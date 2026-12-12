@@ -1,0 +1,3204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mimi's Tentación — Detalles hechos con amor</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Iconos Lucide (versión fija estable y carga diferida) -->
+    <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js" defer></script>
+    <!-- Fuentes Google Fonts: Inter, Playfair Display y Great Vibes -->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FFF8EF;
+            color: #54372E;
+            overflow-x: hidden;
+        }
+        .font-script {
+            font-family: 'Great Vibes', cursive;
+        }
+        .font-serif-brand {
+            font-family: 'Playfair Display', serif;
+        }
+        /* Scrollbar sutil */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FFF8EF;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #B7C9B5;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #0F4D46;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.35s ease-out forwards;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-[#E98573]/30 selection:text-[#0F4D46]">
+
+    <!-- Barra Superior / Header -->
+    <header class="sticky top-0 z-30 bg-[#FFF8EF]/95 backdrop-blur-sm border-b border-[#B7C9B5]/60">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
+            <!-- Marca / Logo -->
+            <div class="flex items-center gap-3 cursor-pointer" onclick="switchToStore()">
+                <div id="brand-logo-container" class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white border border-[#D6A653]/70 flex items-center justify-center shadow-sm shrink-0 overflow-hidden">
+                    <!-- Emblema circular con ilustración -->
+                    <svg viewBox="0 0 120 120" class="w-full h-full">
+                        <rect width="120" height="120" rx="60" fill="#FFFFFF"/>
+                        <circle cx="60" cy="60" r="56" fill="none" stroke="#D6A653" stroke-width="2.2"/>
+                        <circle cx="60" cy="60" r="51.5" fill="none" stroke="#D6A653" stroke-width="1.1"/>
+                        <path d="M 33,22 C 13,44 13,76 33,98" fill="none" stroke="#0F4D46" stroke-width="2.1" stroke-linecap="round"/>
+                        <path d="M 27,31 Q 19,29 17,34 Q 23,35 27,31 Z" fill="#B7C9B5" stroke="#0F4D46" stroke-width="1"/>
+                        <path d="M 22,45 Q 13,44 12,49 Q 18,50 22,45 Z" fill="#B7C9B5" stroke="#0F4D46" stroke-width="1"/>
+                        <path d="M 20,60 Q 11,60 11,65 Q 17,65 20,60 Z" fill="#B7C9B5" stroke="#0F4D46" stroke-width="1"/>
+                        <path d="M 22,75 Q 14,77 15,82 Q 21,80 22,75 Z" fill="#B7C9B5" stroke="#0F4D46" stroke-width="1"/>
+                        <path d="M 28,88 Q 21,92 23,96 Q 28,93 28,88 Z" fill="#B7C9B5" stroke="#0F4D46" stroke-width="1"/>
+                        <path d="M 87,22 C 107,44 107,76 87,98" fill="none" stroke="#0F4D46" stroke-width="2.1" stroke-linecap="round"/>
+                        <path d="M 93,31 Q 101,29 103,34 Q 97,35 93,31 Z" fill="#B7C9B5" stroke="#0F4D46" stroke-width="1"/>
+                        <path d="M 98,45 Q 107,44 108,49 Q 102,50 98,45 Z" fill="#B7C9B5" stroke="#0F4D46" stroke-width="1"/>
+                        <path d="M 100,60 Q 109,60 109,65 Q 103,65 100,60 Z" fill="#B7C9B5" stroke="#0F4D46" stroke-width="1"/>
+                        <path d="M 98,75 Q 106,77 105,82 Q 99,80 98,75 Z" fill="#B7C9B5" stroke="#0F4D46" stroke-width="1"/>
+                        <path d="M 92,88 Q 99,92 97,96 Q 92,93 92,88 Z" fill="#B7C9B5" stroke="#0F4D46" stroke-width="1"/>
+                        <circle cx="60" cy="48" r="19" fill="#54372E"/>
+                        <path d="M 41,48 L 41,72 Q 45,74 47,70 L 47,50 Z" fill="#54372E"/>
+                        <path d="M 79,48 L 79,72 Q 75,74 73,70 L 73,50 Z" fill="#54372E"/>
+                        <path d="M 44,72 L 76,72 L 81,98 Q 60,104 39,98 Z" fill="#FFFFFF" stroke="#54372E" stroke-width="1.3"/>
+                        <path d="M 47,74 L 73,74 L 76,97 Q 60,101 44,97 Z" fill="#E98573"/>
+                        <path d="M 49,74 L 49,68 M 71,74 L 71,68" stroke="#E98573" stroke-width="2.5" stroke-linecap="round"/>
+                        <text x="60" y="88" text-anchor="middle" font-size="6.5" font-weight="800" fill="#FFF8EF" letter-spacing="0.4" font-family="Inter, sans-serif">MIMI'S</text>
+                        <circle cx="60" cy="52" r="14.5" fill="#FDE0D2" stroke="#54372E" stroke-width="1.2"/>
+                        <path d="M 45.5,48 Q 52,38 60,44 Q 68,38 74.5,48 Q 70,35 60,35 Q 50,35 45.5,48 Z" fill="#54372E"/>
+                        <circle cx="54.5" cy="52" r="1.6" fill="#54372E"/>
+                        <circle cx="65.5" cy="52" r="1.6" fill="#54372E"/>
+                        <circle cx="51" cy="56" r="2.3" fill="#E98573" opacity="0.55"/>
+                        <circle cx="69" cy="56" r="2.3" fill="#E98573" opacity="0.55"/>
+                        <path d="M 56.5,57.5 Q 60,61 63.5,57.5" fill="none" stroke="#54372E" stroke-width="1.4" stroke-linecap="round"/>
+                        <path d="M 88,43 C 88,41 85.5,41 85.5,43 C 85.5,41 83,41 83,43 C 83,45.2 85.5,47 85.5,47 C 85.5,47 88,45.2 88,43 Z" fill="#E98573"/>
+                    </svg>
+                </div>
+                <div>
+                    <div class="flex items-baseline gap-1.5 leading-none">
+                        <span id="store-brand-script" class="font-script text-3xl sm:text-4xl text-[#0F4D46]">Mimi's</span>
+                        <span id="store-brand-sub" class="font-serif-brand text-xs sm:text-sm font-bold tracking-[0.2em] text-[#E98573] uppercase">TENTACIÓN</span>
+                    </div>
+                    <p id="store-tagline" class="text-[11px] sm:text-xs text-[#54372E]/80 font-medium mt-0.5">Detalles hechos con amor • Alfajores y Cuchuflís</p>
+                </div>
+            </div>
+
+            <!-- Controles de Navegación: Modo Dueña y Carrito -->
+            <div class="flex items-center gap-2 sm:gap-3">
+                <button id="toggle-mode-btn" onclick="handleOwnerModeClick()" class="px-3 py-2 rounded-full text-xs sm:text-sm font-medium border border-[#B7C9B5] bg-white/80 hover:bg-[#B7C9B5]/25 text-[#54372E] transition flex items-center gap-1.5">
+                    <i data-lucide="store" class="w-4 h-4 text-[#0F4D46]"></i>
+                    <span id="mode-btn-text">Soy la Dueña</span>
+                </button>
+
+                <button id="open-cart-btn" onclick="toggleCart(true)" class="relative px-3.5 sm:px-4 py-2 rounded-full bg-[#0F4D46] hover:bg-[#0F4D46]/90 text-[#FFF8EF] text-xs sm:text-sm font-semibold shadow-sm transition flex items-center gap-2">
+                    <i data-lucide="shopping-bag" class="w-4 h-4 text-[#E98573]"></i>
+                    <span>Carrito</span>
+                    <span id="cart-badge" class="bg-[#E98573] text-white text-[11px] font-bold px-2 py-0.5 rounded-full">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8">
+
+        <!-- ========================================== -->
+        <!-- VISTA 1: TIENDA PARA CLIENTES              -->
+        <!-- ========================================== -->
+        <section id="store-view" class="space-y-8 animate-fade-in">
+
+            <!-- Carrusel de Ofertas / Anuncios -->
+            <div class="relative rounded-3xl overflow-hidden shadow-md border border-[#B7C9B5]/60 bg-[#0F4D46]">
+                <div id="offers-carousel" class="relative w-full h-[195px] sm:h-[235px]">
+                    <!-- Los banners se renderizan dinámicamente con JS -->
+                </div>
+
+                <!-- Botones Anterior / Siguiente del Carrusel -->
+                <button onclick="prevOfferSlide()" aria-label="Oferta anterior" class="hidden sm:flex absolute left-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-white/85 hover:bg-white text-[#0F4D46] items-center justify-center shadow-sm transition z-20">
+                    <i data-lucide="chevron-left" class="w-5 h-5"></i>
+                </button>
+                <button onclick="nextOfferSlide()" aria-label="Siguiente oferta" class="hidden sm:flex absolute right-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-white/85 hover:bg-white text-[#0F4D46] items-center justify-center shadow-sm transition z-20">
+                    <i data-lucide="chevron-right" class="w-5 h-5"></i>
+                </button>
+
+                <!-- Puntos indicadores -->
+                <div id="offers-dots" class="absolute bottom-3 left-1/2 -translate-x-1/2 flex items-center gap-1.5 z-20">
+                    <!-- Dots dinámicos -->
+                </div>
+            </div>
+
+            <!-- Filtros de Categoría -->
+            <div class="flex flex-wrap items-center justify-between gap-3">
+                <div class="flex flex-wrap items-center gap-2" id="category-filters">
+                    <button onclick="filterCategory('Todos')" data-cat="Todos" class="cat-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-[#0F4D46] text-[#FFF8EF] shadow-xs transition">
+                        Todos los Dulces
+                    </button>
+                    <button onclick="filterCategory('Alfajores')" data-cat="Alfajores" class="cat-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white border border-[#B7C9B5] text-[#54372E] hover:bg-[#B7C9B5]/25 transition">
+                        Alfajores
+                    </button>
+                    <button onclick="filterCategory('Cuchuflís')" data-cat="Cuchuflís" class="cat-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white border border-[#B7C9B5] text-[#54372E] hover:bg-[#B7C9B5]/25 transition">
+                        Cuchuflís
+                    </button>
+                    <button onclick="filterCategory('Cajas y Regalos')" data-cat="Cajas y Regalos" class="cat-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white border border-[#B7C9B5] text-[#54372E] hover:bg-[#B7C9B5]/25 transition">
+                        Cajas y Regalos
+                    </button>
+                </div>
+
+                <p class="text-xs text-[#54372E]/75 font-medium" id="products-count-label">Mostrando productos</p>
+            </div>
+
+            <!-- Grilla de Productos -->
+            <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Las tarjetas se renderizan con JavaScript -->
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- VISTA 2: PANEL DE ADMINISTRACIÓN (DUEÑA)   -->
+        <!-- ========================================== -->
+        <section id="admin-view" class="hidden space-y-8 animate-fade-in">
+            <!-- Encabezado del Panel -->
+            <div class="bg-white p-6 rounded-3xl border border-[#B7C9B5]/70 shadow-xs flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-[#E98573]">Panel de Administración</span>
+                    <h2 class="text-2xl font-bold text-[#0F4D46] mt-0.5">Gestiona tu Dulcería</h2>
+                    <p class="text-sm text-[#54372E]/80 mt-1">Edita tu catálogo, precios, ofertas del banner y datos de recepción.</p>
+                </div>
+                <button onclick="toggleMode(false)" class="self-start sm:self-auto px-4 py-2.5 rounded-full bg-[#B7C9B5]/35 hover:bg-[#B7C9B5]/55 text-[#0F4D46] text-sm font-semibold transition flex items-center gap-2">
+                    <i data-lucide="arrow-left" class="w-4 h-4"></i>
+                    <span>Volver a la Tienda</span>
+                </button>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Columna Izquierda: Formularios de Administración -->
+                <div class="lg:col-span-1 space-y-6">
+
+                    <!-- Formulario Agregar / Editar Producto -->
+                    <div class="bg-white p-6 rounded-3xl border border-[#B7C9B5]/70 shadow-xs">
+                        <h3 id="form-title" class="text-lg font-bold text-[#0F4D46] mb-4 flex items-center gap-2">
+                            <i data-lucide="plus-circle" class="w-5 h-5 text-[#E98573]"></i>
+                            <span>Agregar Nuevo Dulce</span>
+                        </h3>
+                        <form id="product-form" onsubmit="saveProduct(event)" class="space-y-4">
+                            <input type="hidden" id="prod-id">
+
+                            <div>
+                                <label class="block text-xs font-semibold text-[#54372E] mb-1">Nombre del producto *</label>
+                                <input type="text" id="prod-name" required placeholder="Ej: Alfajor de Manjar Nuez" class="w-full px-3.5 py-2.5 rounded-xl border border-[#B7C9B5] text-sm focus:outline-none focus:ring-2 focus:ring-[#0F4D46]">
+                            </div>
+
+                            <div class="grid grid-cols-2 gap-3">
+                                <div>
+                                    <label class="block text-xs font-semibold text-[#54372E] mb-1">Precio (CLP) *</label>
+                                    <input type="number" id="prod-price" required min="50" step="10" placeholder="Ej: 1990" class="w-full px-3.5 py-2.5 rounded-xl border border-[#B7C9B5] text-sm focus:outline-none focus:ring-2 focus:ring-[#0F4D46]">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold text-[#54372E] mb-1">Categoría</label>
+                                    <select id="prod-category" class="w-full px-3 py-2.5 rounded-xl border border-[#B7C9B5] text-sm bg-white focus:outline-none focus:ring-2 focus:ring-[#0F4D46]">
+                                        <option value="Alfajores">Alfajores</option>
+                                        <option value="Cuchuflís">Cuchuflís</option>
+                                        <option value="Cajas y Regalos">Cajas y Regalos</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-semibold text-[#54372E] mb-1">Presentación / Cantidad</label>
+                                <input type="text" id="prod-unit" placeholder="Ej: Unidad (70g) o Pack x6" class="w-full px-3.5 py-2.5 rounded-xl border border-[#B7C9B5] text-sm focus:outline-none focus:ring-2 focus:ring-[#0F4D46]">
+                            </div>
+
+                            <!-- Subir Foto del Producto con Ajuste -->
+                            <div>
+                                <label class="block text-xs font-semibold text-[#54372E] mb-1">Foto del Dulce (Opcional)</label>
+                                <input type="file" id="prod-image-file" accept="image/*" onchange="handleProductImageUpload(event)" class="hidden">
+                                <input type="hidden" id="prod-image-data">
+                                <button type="button" onclick="document.getElementById('prod-image-file').click()" class="w-full py-2.5 px-3 rounded-xl border border-dashed border-[#0F4D46]/50 bg-[#FFF8EF] hover:bg-[#B7C9B5]/20 text-xs font-semibold text-[#0F4D46] flex items-center justify-center gap-2 transition">
+                                    <i data-lucide="image-plus" class="w-4 h-4 text-[#E98573]"></i>
+                                    <span id="prod-image-btn-text">Subir Foto desde Galería</span>
+                                </button>
+                                <div id="prod-image-preview-box" class="hidden mt-2 space-y-2.5 bg-[#FFF8EF] p-3 rounded-2xl border border-[#B7C9B5]/70">
+                                    <div class="relative w-full h-36 rounded-xl overflow-hidden border border-[#B7C9B5] bg-white">
+                                        <img id="prod-image-preview" src="" alt="Vista previa" class="w-full h-full object-cover transition-transform duration-150" style="object-position: 50% 50%; transform: scale(1);">
+                                        <button type="button" onclick="clearProductImage()" title="Quitar foto" class="absolute top-1.5 right-1.5 bg-[#54372E]/85 hover:bg-[#54372E] text-white text-[11px] px-2 py-0.5 rounded-full">
+                                            Quitar foto
+                                        </button>
+                                    </div>
+                                    <div class="space-y-2 pt-1">
+                                        <div class="flex items-center justify-between text-[11px] font-semibold text-[#0F4D46]">
+                                            <span>Encuadre y Zoom</span>
+                                            <button type="button" onclick="resetProductImageCrop()" class="text-[#E98573] hover:underline">Centrar</button>
+                                        </div>
+                                        <div class="grid grid-cols-3 gap-2 text-[10px] text-[#54372E]">
+                                            <div>
+                                                <label class="block mb-0.5">Zoom</label>
+                                                <input type="range" id="prod-img-zoom" min="100" max="220" value="100" oninput="updateProductImagePreviewStyle()" class="w-full accent-[#0F4D46]">
+                                            </div>
+                                            <div>
+                                                <label class="block mb-0.5">Horizontal</label>
+                                                <input type="range" id="prod-img-x" min="0" max="100" value="50" oninput="updateProductImagePreviewStyle()" class="w-full accent-[#0F4D46]">
+                                            </div>
+                                            <div>
+                                                <label class="block mb-0.5">Vertical</label>
+                                                <input type="range" id="prod-img-y" min="0" max="100" value="50" oninput="updateProductImagePreviewStyle()" class="w-full accent-[#0F4D46]">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-semibold text-[#54372E] mb-1">Descripción corta</label>
+                                <textarea id="prod-desc" rows="2" placeholder="Ej: Galleta suave rellena con abundante manjar casero..." class="w-full px-3.5 py-2 rounded-xl border border-[#B7C9B5] text-sm focus:outline-none focus:ring-2 focus:ring-[#0F4D46]"></textarea>
+                            </div>
+
+                            <div class="flex items-center gap-2 pt-1">
+                                <button type="submit" id="save-prod-btn" class="flex-1 py-2.5 px-4 rounded-xl bg-[#E98573] hover:bg-[#E98573]/90 text-white font-semibold text-sm shadow-xs transition">
+                                    Guardar Producto
+                                </button>
+                                <button type="button" id="cancel-edit-btn" onclick="resetProductForm()" class="hidden py-2.5 px-3 rounded-xl border border-[#B7C9B5] text-xs font-semibold text-[#54372E] hover:bg-[#B7C9B5]/20">
+                                    Cancelar
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Gestionar Ofertas del Carrusel Superior -->
+                    <div class="bg-white p-6 rounded-3xl border border-[#B7C9B5]/70 shadow-xs space-y-4">
+                        <div class="flex items-center justify-between">
+                            <h3 class="text-lg font-bold text-[#0F4D46] flex items-center gap-2">
+                                <i data-lucide="megaphone" class="w-5 h-5 text-[#E98573]"></i>
+                                <span>Ofertas del Banner</span>
+                            </h3>
+                            <span id="offers-count-badge" class="text-xs font-semibold bg-[#B7C9B5]/35 text-[#0F4D46] px-2.5 py-0.5 rounded-full">0 activas</span>
+                        </div>
+                        <p class="text-xs text-[#54372E]/75">Crea o edita anuncios promocionales para el carrusel principal.</p>
+
+                        <form id="offer-form" onsubmit="saveOfferSlide(event)" class="space-y-3 border-b border-[#B7C9B5]/50 pb-4">
+                            <input type="hidden" id="offer-edit-id">
+                            <div>
+                                <label class="block text-xs font-semibold text-[#54372E] mb-1">Etiqueta superior</label>
+                                <input type="text" id="offer-badge" placeholder="Ej: PROMO DULCE DE LA SEMANA" class="w-full px-3 py-2 rounded-xl border border-[#B7C9B5] text-xs focus:outline-none focus:ring-2 focus:ring-[#0F4D46]">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-[#54372E] mb-1">Título de la oferta (opcional si subes imagen)</label>
+                                <input type="text" id="offer-title" placeholder="Ej: Pack 12 Cuchuflís + 2 Alfajores" class="w-full px-3 py-2 rounded-xl border border-[#B7C9B5] text-xs focus:outline-none focus:ring-2 focus:ring-[#0F4D46]">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-[#54372E] mb-1">Descripción o precio promo</label>
+                                <input type="text" id="offer-subtitle" placeholder="Ej: Lleva el combo familiar por solo $5.500" class="w-full px-3 py-2 rounded-xl border border-[#B7C9B5] text-xs focus:outline-none focus:ring-2 focus:ring-[#0F4D46]">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-[#54372E] mb-1">Color de fondo (si no subes imagen)</label>
+                                <select id="offer-theme" class="w-full px-3 py-2 rounded-xl border border-[#B7C9B5] text-xs bg-white focus:outline-none focus:ring-2 focus:ring-[#0F4D46]">
+                                    <option value="emerald">Verde Bosque Artesanal</option>
+                                    <option value="terracotta">Terracota Coral Dulce</option>
+                                    <option value="gold">Dorado Miel y Manjar</option>
+                                    <option value="brand">Portada Blanca con Logo</option>
+                                </select>
+                            </div>
+
+                            <!-- Imagen personalizada para el banner -->
+                            <div>
+                                <label class="block text-xs font-semibold text-[#54372E] mb-1">Imagen de fondo del Banner (Opcional — ideal 1200×260 px)</label>
+                                <input type="file" id="offer-image-file" accept="image/*" onchange="handleOfferImageUpload(event)" class="hidden">
+                                <input type="hidden" id="offer-image-data">
+                                <button type="button" onclick="document.getElementById('offer-image-file').click()" class="w-full py-2 px-3 rounded-xl border border-dashed border-[#0F4D46]/50 bg-[#FFF8EF] hover:bg-[#B7C9B5]/20 text-xs font-semibold text-[#0F4D46] flex items-center justify-center gap-1.5 transition">
+                                    <i data-lucide="image" class="w-3.5 h-3.5 text-[#E98573]"></i>
+                                    <span id="offer-image-btn-text">Subir Imagen para el Banner</span>
+                                </button>
+                                <div id="offer-image-preview-box" class="hidden mt-2 space-y-2.5 bg-[#FFF8EF] p-3 rounded-2xl border border-[#B7C9B5]/70">
+                                    <div class="relative w-full h-28 rounded-xl overflow-hidden border border-[#B7C9B5] bg-white">
+                                        <img id="offer-image-preview" src="" alt="Vista previa banner" class="w-full h-full object-cover transition-transform duration-150" style="object-position: 50% 50%; transform: scale(1);">
+                                        <button type="button" onclick="clearOfferImage()" class="absolute top-1.5 right-1.5 bg-[#54372E]/85 hover:bg-[#54372E] text-white text-[10px] px-2 py-0.5 rounded-full">
+                                            Quitar
+                                        </button>
+                                    </div>
+                                    <div class="flex items-center justify-between gap-2 pt-0.5">
+                                        <span class="text-[11px] font-semibold text-[#0F4D46]">Ajuste de imagen:</span>
+                                        <div class="flex items-center gap-1.5">
+                                            <button type="button" id="offer-fit-cover-btn" onclick="setOfferImageFit('cover')" class="px-2 py-0.5 rounded-md text-[10px] font-semibold bg-[#0F4D46] text-[#FFF8EF]">Rellenar banner</button>
+                                            <button type="button" id="offer-fit-contain-btn" onclick="setOfferImageFit('contain')" class="px-2 py-0.5 rounded-md text-[10px] font-semibold bg-white border border-[#B7C9B5] text-[#54372E]">Mostrar completa</button>
+                                        </div>
+                                    </div>
+                                    <div class="grid grid-cols-3 gap-2 text-[10px] text-[#54372E]">
+                                        <div>
+                                            <label class="block mb-0.5">Zoom</label>
+                                            <input type="range" id="offer-img-zoom" min="50" max="200" value="100" oninput="updateOfferImagePreviewStyle()" class="w-full accent-[#0F4D46]">
+                                        </div>
+                                        <div>
+                                            <label class="block mb-0.5">Horizontal</label>
+                                            <input type="range" id="offer-img-x" min="0" max="100" value="50" oninput="updateOfferImagePreviewStyle()" class="w-full accent-[#0F4D46]">
+                                        </div>
+                                        <div>
+                                            <label class="block mb-0.5">Vertical</label>
+                                            <input type="range" id="offer-img-y" min="0" max="100" value="50" oninput="updateOfferImagePreviewStyle()" class="w-full accent-[#0F4D46]">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center gap-2">
+                                <button type="submit" id="save-offer-btn" class="flex-1 py-2 px-4 rounded-xl bg-[#E98573] hover:bg-[#E98573]/90 text-white font-semibold text-xs transition">
+                                    Publicar Oferta en Carrusel
+                                </button>
+                                <button type="button" id="cancel-offer-edit-btn" onclick="resetOfferForm()" class="hidden py-2 px-3 rounded-xl border border-[#B7C9B5] text-xs font-semibold text-[#54372E] hover:bg-[#B7C9B5]/20">
+                                    Cancelar
+                                </button>
+                            </div>
+                        </form>
+
+                        <!-- Lista de ofertas activas -->
+                        <div id="admin-offers-list" class="space-y-2 max-h-56 overflow-y-auto pr-1">
+                            <!-- Renderizado con JS -->
+                        </div>
+                    </div>
+
+                    <!-- Logo de la Tienda -->
+                    <div class="bg-white p-6 rounded-3xl border border-[#B7C9B5]/70 shadow-xs space-y-3">
+                        <h3 class="text-lg font-bold text-[#0F4D46] flex items-center gap-2">
+                            <i data-lucide="sparkles" class="w-5 h-5 text-[#E98573]"></i>
+                            <span>Logo de la Tienda</span>
+                        </h3>
+                        <p class="text-xs text-[#54372E]/75">Sube tu propio logo si deseas reemplazar el emblema ilustrado.</p>
+                        <input type="file" id="logo-image-file" accept="image/*" onchange="handleLogoUpload(event)" class="hidden">
+                        <div class="flex items-center gap-2">
+                            <button type="button" onclick="document.getElementById('logo-image-file').click()" class="flex-1 py-2 px-3 rounded-xl bg-[#FFF8EF] hover:bg-[#B7C9B5]/25 border border-[#B7C9B5] text-xs font-semibold text-[#0F4D46] transition">
+                                Subir Logo Propio
+                            </button>
+                            <button type="button" id="reset-logo-btn" onclick="resetBrandLogo()" class="hidden py-2 px-3 rounded-xl border border-[#E98573]/50 text-xs font-semibold text-[#E98573] hover:bg-[#E98573]/10 transition">
+                                Restaurar
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Datos de la Tienda, Recepción Externa y Transferencia -->
+                    <div class="bg-white p-6 rounded-3xl border border-[#B7C9B5]/70 shadow-xs">
+                        <h3 class="text-lg font-bold text-[#0F4D46] mb-3 flex items-center gap-2">
+                            <i data-lucide="landmark" class="w-5 h-5 text-[#E98573]"></i>
+                            <span>Tienda, Pedidos y Transferencia</span>
+                        </h3>
+                        <form id="bank-form" onsubmit="saveBankSettings(event)" class="space-y-3">
+                            <div>
+                                <label class="block text-xs font-semibold text-[#54372E] mb-1">Nombre de la Tienda / Emprendimiento</label>
+                                <input type="text" id="bank-store-name" required placeholder="Ej: Mimi's Tentación" class="w-full px-3 py-2 rounded-xl border border-[#B7C9B5] text-xs focus:outline-none focus:ring-2 focus:ring-[#0F4D46]">
+                            </div>
+                            <div class="p-3 rounded-2xl bg-[#B7C9B5]/20 border border-[#B7C9B5]/60 space-y-2.5">
+                                <p class="text-[11px] font-bold text-[#0F4D46]">Recepción de Pedidos (Aplicación Externa):</p>
+                                <div>
+                                    <label class="block text-xs font-semibold text-[#54372E] mb-1">WhatsApp de Pedidos (con código país) *</label>
+                                    <input type="tel" id="bank-whatsapp" required placeholder="Ej: 56912345678" class="w-full px-3 py-2 rounded-xl border border-[#B7C9B5] bg-white text-xs focus:outline-none focus:ring-2 focus:ring-[#0F4D46]">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold text-[#54372E] mb-1">URL Webhook (Google Sheets, Make, Telegram) — Opcional</label>
+                                    <input type="url" id="bank-webhook" placeholder="https://hook.us1.make.com/..." class="w-full px-3 py-2 rounded-xl border border-[#B7C9B5] bg-white text-xs focus:outline-none focus:ring-2 focus:ring-[#0F4D46]">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-[#54372E] mb-1">Titular de la cuenta</label>
+                                <input type="text" id="bank-holder" required class="w-full px-3 py-2 rounded-xl border border-[#B7C9B5] text-xs focus:outline-none focus:ring-2 focus:ring-[#0F4D46]">
+                            </div>
+                            <div class="grid grid-cols-2 gap-2.5">
+                                <div>
+                                    <label class="block text-xs font-semibold text-[#54372E] mb-1">RUT</label>
+                                    <input type="text" id="bank-rut" required class="w-full px-3 py-2 rounded-xl border border-[#B7C9B5] text-xs focus:outline-none focus:ring-2 focus:ring-[#0F4D46]">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold text-[#54372E] mb-1">Banco</label>
+                                    <input type="text" id="bank-name" required class="w-full px-3 py-2 rounded-xl border border-[#B7C9B5] text-xs focus:outline-none focus:ring-2 focus:ring-[#0F4D46]">
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-2 gap-2.5">
+                                <div>
+                                    <label class="block text-xs font-semibold text-[#54372E] mb-1">Tipo de Cuenta</label>
+                                    <input type="text" id="bank-type" required class="w-full px-3 py-2 rounded-xl border border-[#B7C9B5] text-xs focus:outline-none focus:ring-2 focus:ring-[#0F4D46]">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold text-[#54372E] mb-1">N° de Cuenta</label>
+                                    <input type="text" id="bank-number" required class="w-full px-3 py-2 rounded-xl border border-[#B7C9B5] text-xs focus:outline-none focus:ring-2 focus:ring-[#0F4D46]">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-[#54372E] mb-1">Correo de confirmación (Opcional)</label>
+                                <input type="email" id="bank-email" placeholder="pedidos@mimistentacion.cl" class="w-full px-3 py-2 rounded-xl border border-[#B7C9B5] text-xs focus:outline-none focus:ring-2 focus:ring-[#0F4D46]">
+                            </div>
+                            <button type="submit" class="w-full py-2.5 px-4 rounded-xl bg-[#0F4D46] hover:bg-[#0F4D46]/90 text-[#FFF8EF] font-semibold text-xs transition">
+                                Guardar Datos de Tienda y Cuenta
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Cambiar Contraseña y Exportar Configuración -->
+                    <div class="bg-white p-6 rounded-3xl border border-[#B7C9B5]/70 shadow-xs space-y-4">
+                        <div>
+                            <h3 class="text-lg font-bold text-[#0F4D46] mb-1 flex items-center gap-2">
+                                <i data-lucide="lock" class="w-5 h-5 text-[#E98573]"></i>
+                                <span>Seguridad y Publicación</span>
+                            </h3>
+                            <p class="text-xs text-[#54372E]/75">Cambia la clave de acceso al panel de dueña.</p>
+                        </div>
+                        <form onsubmit="changeOwnerPassword(event)" class="flex gap-2">
+                            <input type="password" id="new-owner-pass" required minlength="4" placeholder="Nueva clave (mín. 4)" class="flex-1 px-3 py-2 rounded-xl border border-[#B7C9B5] text-xs focus:outline-none focus:ring-2 focus:ring-[#0F4D46]">
+                            <button type="submit" class="px-4 py-2 rounded-xl bg-[#B7C9B5]/45 hover:bg-[#B7C9B5]/70 text-[#0F4D46] font-semibold text-xs transition">
+                                Cambiar
+                            </button>
+                        </form>
+                        <div class="pt-3 border-t border-[#B7C9B5]/50 space-y-2">
+                            <p class="text-[11px] text-[#54372E]/80">¿Vas a subir el archivo HTML a internet? Copia tus datos reales configurados para fijarlos en el código:</p>
+                            <button type="button" onclick="exportConfigSnippet()" class="w-full py-2 px-3 rounded-xl border border-[#0F4D46]/40 bg-[#FFF8EF] hover:bg-[#B7C9B5]/25 text-[#0F4D46] font-semibold text-xs transition flex items-center justify-center gap-1.5">
+                                <i data-lucide="code-2" class="w-4 h-4 text-[#E98573]"></i>
+                                <span>Exportar Datos para Fijar en el HTML</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna Derecha Única: Lista de Productos Actuales -->
+                <div class="lg:col-span-2 space-y-6">
+                    <div class="bg-white p-6 rounded-3xl border border-[#B7C9B5]/70 shadow-xs">
+                        <div class="flex items-center justify-between mb-4">
+                            <h3 class="text-lg font-bold text-[#0F4D46]">Catálogo Actual</h3>
+                            <span id="admin-count" class="text-xs font-semibold bg-[#B7C9B5]/35 text-[#0F4D46] px-3 py-1 rounded-full">0 productos</span>
+                        </div>
+                        <div id="admin-products-list" class="divide-y divide-[#B7C9B5]/40">
+                            <!-- Lista editable generada por JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página / Autoría -->
+    <footer class="mt-auto border-t border-[#B7C9B5]/60 bg-white/75 backdrop-blur-xs">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-[#54372E]/75">
+            <p class="font-medium">
+                © <span id="footer-year">2026</span> <strong class="text-[#0F4D46]">Mimi's Tentación</strong> • Detalles hechos con amor
+            </p>
+            <p class="flex items-center gap-1.5">
+                <span>Desarrollado y diseñado con</span>
+                <span class="text-[#E98573]">♥</span>
+                <span>por <strong class="text-[#0F4D46]">Tu Nombre</strong></span>
+            </p>
+        </div>
+    </footer>
+
+    <!-- ========================================== -->
+    <!-- MODAL DE CONTRASEÑA PARA MODO DUEÑA        -->
+    <!-- ========================================== -->
+    <div id="owner-auth-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4">
+        <div onclick="closeAuthModal()" class="fixed inset-0 bg-[#54372E]/45 backdrop-blur-xs"></div>
+        <div class="relative bg-[#FFF8EF] w-full max-w-sm rounded-3xl p-6 border border-[#B7C9B5] shadow-2xl z-10 space-y-4 animate-fade-in">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-10 h-10 rounded-full bg-[#0F4D46] text-[#FFF8EF] flex items-center justify-center">
+                        <i data-lucide="key-round" class="w-5 h-5 text-[#E98573]"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-[#0F4D46] text-base">Acceso Dueña</h3>
+                        <p class="text-xs text-[#54372E]/75">Ingresa tu contraseña para administrar</p>
+                    </div>
+                </div>
+                <button onclick="closeAuthModal()" class="p-1.5 rounded-full hover:bg-[#B7C9B5]/30 text-[#54372E]">
+                    <i data-lucide="x" class="w-4 h-4"></i>
+                </button>
+            </div>
+
+            <form onsubmit="verifyOwnerPassword(event)" class="space-y-3">
+                <div>
+                    <input type="password" id="owner-pin-input" required placeholder="Contraseña de acceso" class="w-full px-4 py-3 rounded-xl border border-[#B7C9B5] bg-white text-sm text-center tracking-widest font-bold focus:outline-none focus:ring-2 focus:ring-[#0F4D46]">
+                    <p id="auth-error-msg" class="hidden text-xs text-[#E98573] font-semibold mt-1.5 text-center">Contraseña incorrecta. Inténtalo nuevamente.</p>
+                </div>
+                <button type="submit" class="w-full py-3 rounded-full bg-[#0F4D46] hover:bg-[#0F4D46]/90 text-[#FFF8EF] font-semibold text-sm transition">
+                    Entrar al Panel
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- PANEL DESLIZANTE (DRAWER) DEL CARRITO       -->
+    <!-- ========================================== -->
+    <div id="cart-overlay" class="fixed inset-0 z-40 hidden">
+        <div onclick="toggleCart(false)" class="fixed inset-0 bg-[#54372E]/40 backdrop-blur-xs transition-opacity"></div>
+
+        <aside class="fixed top-0 right-0 h-full w-full max-w-md bg-[#FFF8EF] shadow-2xl border-l border-[#B7C9B5] flex flex-col z-50">
+            <!-- Header del Drawer -->
+            <div class="p-5 bg-white border-b border-[#B7C9B5]/60 flex items-center justify-between">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-9 h-9 rounded-full bg-[#0F4D46] text-[#FFF8EF] flex items-center justify-center">
+                        <i data-lucide="shopping-bag" class="w-4 h-4 text-[#E98573]"></i>
+                    </div>
+                    <div>
+                        <h3 id="drawer-title" class="font-bold text-[#0F4D46] text-base">Tu Carrito</h3>
+                        <p class="text-[11px] text-[#54372E]/70" id="drawer-subtitle">Revisa tus dulces artesanales</p>
+                    </div>
+                </div>
+                <button onclick="toggleCart(false)" class="p-2 rounded-full hover:bg-[#B7C9B5]/30 text-[#54372E] transition">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <!-- Paso 1: Lista de Productos en el Carrito -->
+            <div id="cart-step-items" class="flex-1 overflow-y-auto p-5 space-y-4">
+                <div id="pending-order-banner" class="hidden p-3.5 rounded-2xl bg-[#25D366]/15 border border-[#25D366] flex items-center justify-between gap-2">
+                    <div class="text-xs text-[#0F4D46]">
+                        <p class="font-bold">Tienes un pedido pendiente de enviar por WhatsApp</p>
+                        <p class="text-[11px] text-[#54372E]/80">Toca "Ver envío" para abrir WhatsApp con tu pedido anterior.</p>
+                    </div>
+                    <button type="button" onclick="renderPendingOrderStep()" class="px-3 py-1.5 rounded-full bg-[#25D366] text-white text-xs font-bold shrink-0">
+                        Ver envío
+                    </button>
+                </div>
+                <div id="cart-items-container" class="space-y-3"></div>
+            </div>
+
+            <!-- Footer del Paso 1 -->
+            <div id="cart-footer" class="p-5 bg-white border-t border-[#B7C9B5]/60 space-y-3">
+                <div class="flex items-center justify-between text-base font-bold text-[#0F4D46]">
+                    <span>Subtotal productos</span>
+                    <span id="cart-total-price" class="text-xl text-[#E98573]">$0</span>
+                </div>
+                <button onclick="goToPaymentStep()" class="w-full py-3.5 px-5 rounded-full bg-[#0F4D46] hover:bg-[#0F4D46]/90 text-[#FFF8EF] font-semibold text-sm shadow-sm transition flex items-center justify-center gap-2">
+                    <span>Continuar al Pago</span>
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </button>
+            </div>
+
+            <!-- Paso 2: Entrega, Datos del Cliente y Pago -->
+            <div id="cart-step-payment" class="hidden flex-1 overflow-y-auto p-5 space-y-5">
+                <button type="button" onclick="backToCartItems()" class="text-xs font-semibold text-[#0F4D46] hover:underline flex items-center gap-1">
+                    <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i>
+                    <span>Volver al detalle del carrito</span>
+                </button>
+
+                <!-- Resumen dinámico de totales -->
+                <div class="bg-white p-4 rounded-2xl border border-[#B7C9B5] space-y-1.5 text-xs">
+                    <div class="flex justify-between text-[#54372E]/80">
+                        <span>Subtotal dulces:</span>
+                        <span id="checkout-subtotal-display" class="font-semibold">$0</span>
+                    </div>
+                    <div id="checkout-delivery-row" class="hidden flex justify-between text-[#0F4D46]">
+                        <span id="checkout-delivery-label">Delivery:</span>
+                        <span id="checkout-delivery-fee" class="font-semibold">$0</span>
+                    </div>
+                    <div class="flex justify-between items-center pt-1.5 border-t border-[#B7C9B5]/50 font-bold text-sm text-[#0F4D46]">
+                        <span>Total a Pagar:</span>
+                        <span id="checkout-total-display" class="text-lg text-[#E98573]">$0</span>
+                    </div>
+                </div>
+
+                <!-- Datos del Cliente -->
+                <div class="space-y-3">
+                    <div>
+                        <label class="block text-xs font-bold text-[#0F4D46] mb-1">Tu Nombre *</label>
+                        <input type="text" id="customer-name" oninput="this.classList.remove('border-[#E98573]', 'ring-2', 'ring-[#E98573]/40')" placeholder="Ej: María Pérez" class="w-full px-3.5 py-2.5 rounded-xl border border-[#B7C9B5] bg-white text-sm focus:outline-none focus:ring-2 focus:ring-[#0F4D46]">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-[#0F4D46] mb-1">Tu Número de Teléfono *</label>
+                        <input type="tel" id="customer-phone" oninput="this.classList.remove('border-[#E98573]', 'ring-2', 'ring-[#E98573]/40')" placeholder="Ej: +56 9 1234 5678" class="w-full px-3.5 py-2.5 rounded-xl border border-[#B7C9B5] bg-white text-sm focus:outline-none focus:ring-2 focus:ring-[#0F4D46]">
+                    </div>
+                </div>
+
+                <!-- Opción de Delivery -->
+                <div class="space-y-2.5">
+                    <label class="block text-xs font-bold text-[#0F4D46]">¿Deseas agregar Delivery? *</label>
+                    <div class="grid grid-cols-2 gap-3">
+                        <button type="button" id="deliv-no-btn" onclick="selectDeliveryOption(false)" class="p-3 rounded-2xl border-2 border-[#0F4D46] bg-[#0F4D46]/10 text-[#0F4D46] flex flex-col items-center gap-1 transition">
+                            <i data-lucide="store" class="w-5 h-5"></i>
+                            <span class="text-xs font-bold">No (Retiro)</span>
+                            <span class="text-[11px] opacity-80">$0</span>
+                        </button>
+                        <button type="button" id="deliv-yes-btn" onclick="selectDeliveryOption(true)" class="p-3 rounded-2xl border border-[#B7C9B5] bg-white text-[#54372E] flex flex-col items-center gap-1 transition">
+                            <i data-lucide="truck" class="w-5 h-5"></i>
+                            <span class="text-xs font-bold">Agregar Delivery</span>
+                            <span class="text-[11px] opacity-80">Elegir sector</span>
+                        </button>
+                    </div>
+
+                    <!-- Sector Obligatorio cuando pide Delivery -->
+                    <div id="delivery-sector-box" class="hidden bg-white p-3.5 rounded-2xl border border-[#B7C9B5] space-y-2.5 animate-fade-in">
+                        <label class="block text-xs font-bold text-[#0F4D46]">Selecciona tu Sector (Obligatorio) *</label>
+                        <div class="grid grid-cols-2 gap-2.5">
+                            <button type="button" id="sector-ah-btn" onclick="selectDeliverySector('Alto Hospicio', 2500)" class="p-2.5 rounded-xl border border-[#B7C9B5] bg-[#FFF8EF] text-[#54372E] flex flex-col items-center text-center transition">
+                                <span class="text-xs font-bold">Alto Hospicio</span>
+                                <span class="text-xs font-semibold text-[#E98573] mt-0.5">+$2.500</span>
+                            </button>
+                            <button type="button" id="sector-iqq-btn" onclick="selectDeliverySector('Iquique', 3500)" class="p-2.5 rounded-xl border border-[#B7C9B5] bg-[#FFF8EF] text-[#54372E] flex flex-col items-center text-center transition">
+                                <span class="text-xs font-bold">Iquique</span>
+                                <span class="text-xs font-semibold text-[#E98573] mt-0.5">+$3.500</span>
+                            </button>
+                        </div>
+                        <div>
+                            <label class="block text-[11px] font-bold text-[#0F4D46] mb-1">Dirección exacta / Referencia (Obligatorio) *</label>
+                            <input type="text" id="delivery-address" oninput="this.classList.remove('border-[#E98573]', 'ring-2', 'ring-[#E98573]/40')" placeholder="Ej: Calle Los Aromos #123, Depto 4B" class="w-full px-3 py-2 rounded-xl border border-[#B7C9B5] bg-[#FFF8EF] text-xs focus:outline-none focus:ring-2 focus:ring-[#0F4D46]">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Selección de Método de Pago -->
+                <div>
+                    <label class="block text-xs font-bold text-[#0F4D46] mb-2">Elige Método de Pago *</label>
+                    <div class="grid grid-cols-2 gap-3">
+                        <button type="button" id="pay-cash-btn" onclick="selectPaymentMethod('cash')" class="p-3.5 rounded-2xl border-2 border-[#0F4D46] bg-[#0F4D46]/10 text-[#0F4D46] flex flex-col items-center gap-1.5 transition">
+                            <i data-lucide="banknote" class="w-6 h-6"></i>
+                            <span class="text-xs font-bold">Efectivo</span>
+                        </button>
+                        <button type="button" id="pay-transfer-btn" onclick="selectPaymentMethod('transfer')" class="p-3.5 rounded-2xl border border-[#B7C9B5] bg-white text-[#54372E] flex flex-col items-center gap-1.5 transition">
+                            <i data-lucide="landmark" class="w-6 h-6"></i>
+                            <span class="text-xs font-bold">Transferencia</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Detalles Efectivo -->
+                <div id="cash-details" class="bg-white p-4 rounded-2xl border border-[#B7C9B5] space-y-3">
+                    <p class="text-xs text-[#54372E]/85 leading-relaxed">
+                        Pagas en efectivo al momento de retirar o recibir tu pedido.
+                    </p>
+                    <div>
+                        <label class="block text-xs font-semibold text-[#54372E] mb-1">¿Necesitas vuelto? (Opcional)</label>
+                        <input type="text" id="cash-change-note" placeholder="Ej: Pago con billete de $10.000" class="w-full px-3 py-2 rounded-xl border border-[#B7C9B5] text-xs focus:outline-none focus:ring-2 focus:ring-[#0F4D46]">
+                    </div>
+                </div>
+
+                <!-- Detalles Transferencia -->
+                <div id="transfer-details" class="hidden bg-white p-4 rounded-2xl border border-[#B7C9B5] space-y-3">
+                    <!-- Temporizador de Tiempo Máximo para Transferir -->
+                    <div id="transfer-timer-box" class="p-3 rounded-xl bg-[#0F4D46]/10 border border-[#0F4D46]/30 flex items-center justify-between gap-2 transition-colors">
+                        <div class="flex items-center gap-2 min-w-0">
+                            <i data-lucide="clock" class="w-4 h-4 text-[#E98573] shrink-0"></i>
+                            <div class="text-xs leading-tight">
+                                <p class="font-bold text-[#0F4D46]">Tiempo máximo para transferir</p>
+                                <p class="text-[10px] text-[#54372E]/75">Sube tu comprobante antes de que acabe</p>
+                            </div>
+                        </div>
+                        <span id="transfer-timer-countdown" class="font-mono text-base font-extrabold text-[#0F4D46] bg-white px-2.5 py-1 rounded-lg border border-[#B7C9B5] shrink-0">20:00</span>
+                    </div>
+
+                    <!-- Banner de Tiempo Expirado -->
+                    <div id="transfer-expired-box" class="hidden p-3.5 rounded-xl bg-[#E98573]/15 border border-[#E98573] text-center space-y-2">
+                        <p class="text-xs font-bold text-[#54372E]">⏰ Se acabó el tiempo máximo de 20 minutos para transferir</p>
+                        <p class="text-[11px] text-[#54372E]/80">Por seguridad, debes reiniciar el tiempo si deseas realizar la transferencia ahora.</p>
+                        <button type="button" onclick="restartTransferTimer()" class="px-4 py-1.5 rounded-full bg-[#0F4D46] hover:bg-[#0F4D46]/90 text-[#FFF8EF] text-xs font-semibold transition">
+                            Reiniciar tiempo (20 min)
+                        </button>
+                    </div>
+
+                    <div id="transfer-active-content" class="space-y-3">
+                        <div class="flex items-center justify-between">
+                            <p class="text-xs font-bold text-[#0F4D46]">Datos para Transferir:</p>
+                            <button type="button" onclick="copyBankDetails()" class="text-xs font-semibold text-[#E98573] hover:underline flex items-center gap-1">
+                                <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                                <span>Copiar datos</span>
+                            </button>
+                        </div>
+                        <div id="bank-info-box" class="text-xs text-[#54372E] space-y-1 bg-[#FFF8EF] p-3 rounded-xl border border-[#B7C9B5]/60"></div>
+
+                        <!-- Comprobante Obligatorio con Verificación -->
+                        <div class="pt-1 space-y-2">
+                            <label class="block text-xs font-bold text-[#0F4D46]">
+                                Comprobante de Transferencia (Obligatorio) *
+                            </label>
+                            <p class="text-[11px] text-[#54372E]/75">Sube la captura o foto de tu transferencia para comprobar el monto, fecha y cuenta destino.</p>
+
+                            <input type="file" id="transfer-receipt-file" accept="image/*" onchange="handleReceiptUpload(event)" class="hidden">
+                            <input type="hidden" id="transfer-receipt-data">
+
+                            <button type="button" onclick="document.getElementById('transfer-receipt-file').click()" class="w-full py-2.5 px-3 rounded-xl border border-dashed border-[#0F4D46] bg-[#FFF8EF] hover:bg-[#B7C9B5]/20 text-xs font-semibold text-[#0F4D46] flex items-center justify-center gap-2 transition">
+                                <i data-lucide="upload" class="w-4 h-4 text-[#E98573]"></i>
+                                <span id="receipt-btn-text">Subir Comprobante de Transferencia</span>
+                            </button>
+
+                            <div id="receipt-preview-box" class="hidden space-y-2">
+                                <div class="relative rounded-xl overflow-hidden border border-[#B7C9B5] bg-[#FFF8EF]">
+                                    <img id="receipt-preview-img" src="" alt="Comprobante de transferencia" class="w-full max-h-40 object-contain mx-auto">
+                                    <button type="button" onclick="clearReceiptUpload()" class="absolute top-1.5 right-1.5 bg-[#54372E]/85 hover:bg-[#54372E] text-white text-[10px] px-2 py-0.5 rounded-full">
+                                        Cambiar
+                                    </button>
+                                    <span id="receipt-verify-badge" class="absolute bottom-1.5 right-1.5 bg-[#0F4D46] text-[#FFF8EF] text-[10px] font-bold px-2.5 py-0.5 rounded-full">
+                                        Analizando...
+                                    </span>
+                                </div>
+
+                                <!-- Resultado de verificación del comprobante -->
+                                <div id="receipt-verification-box" class="p-3 rounded-xl border border-[#B7C9B5] bg-[#FFF8EF] text-xs space-y-1"></div>
+
+                                <!-- Opción de respaldo manual si el OCR falla o la captura es borrosa -->
+                                <label id="manual-receipt-override-box" class="hidden flex items-start gap-2 p-2.5 rounded-xl bg-white border border-[#B7C9B5] cursor-pointer text-[11px] text-[#54372E]">
+                                    <input type="checkbox" id="manual-receipt-override" onchange="toggleManualReceiptOverride(this.checked)" class="mt-0.5 accent-[#0F4D46]">
+                                    <span>Confirmo que ya realicé la transferencia al número de cuenta indicado y adjunté el comprobante real (para revisión manual de la dueña).</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Botón Confirmar Pedido -->
+                <button id="confirm-order-btn" onclick="confirmOrder()" class="w-full py-3.5 px-5 rounded-full bg-[#E98573] hover:bg-[#E98573]/90 text-white font-bold text-sm shadow-md transition flex items-center justify-center gap-2">
+                    <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+                    <span>Confirmar Pedido</span>
+                </button>
+            </div>
+
+            <!-- Paso 3: Envío Final por WhatsApp -->
+            <div id="cart-step-success" class="hidden flex-1 overflow-y-auto p-6 flex flex-col items-center justify-center text-center space-y-4">
+                <div class="w-16 h-16 rounded-full bg-[#25D366]/20 text-[#0F4D46] flex items-center justify-center">
+                    <i data-lucide="send" class="w-8 h-8 text-[#0F4D46]"></i>
+                </div>
+                <h4 class="text-xl font-bold text-[#0F4D46]">¡Paso final: envía tu pedido!</h4>
+                <p id="order-summary-msg" class="text-sm text-[#54372E]/85"></p>
+                <div id="order-receipt-box" class="w-full bg-white p-4 rounded-2xl border border-[#B7C9B5] text-left text-xs space-y-1.5"></div>
+                <a id="send-whatsapp-order-btn" href="#" target="_blank" rel="noopener noreferrer" onclick="markPendingOrderSent()" class="w-full py-3.5 px-5 rounded-full bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-sm shadow-md transition flex items-center justify-center gap-2">
+                    <i data-lucide="message-circle" class="w-4 h-4"></i>
+                    <span>Enviar Pedido por WhatsApp</span>
+                </a>
+                <button id="finish-cart-btn" onclick="finishAndResetCart()" class="w-full py-2.5 px-5 rounded-full bg-[#0F4D46] text-[#FFF8EF] font-semibold text-xs transition">
+                    Listo, volver a la tienda
+                </button>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Notificación Flotante (Toast) -->
+    <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden bg-[#0F4D46] text-[#FFF8EF] px-4 py-2.5 rounded-full shadow-lg text-xs sm:text-sm font-medium flex items-center gap-2">
+        <i data-lucide="sparkles" class="w-4 h-4 text-[#E98573]"></i>
+        <span id="toast-msg">Producto agregado</span>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- SINCRONIZACIÓN EN LA NUBE (TIEMPO REAL)    -->
+    <!-- ========================================== -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, doc, setDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        const defaultFirebaseConfig = {
+            apiKey: "AIzaSyAI5Bx2w-RuM9PTexVry-dpjalsD2E9u3Q",
+            authDomain: "mimis-tentacion.firebaseapp.com",
+            projectId: "mimis-tentacion",
+            storageBucket: "mimis-tentacion.firebasestorage.app",
+            messagingSenderId: "1026321106423",
+            appId: "1:1026321106423:web:99bb9a57599c0cda2ddaf2"
+        };
+
+        async function initCloudSync() {
+            try {
+                const firebaseConfig = (typeof __firebase_config !== 'undefined' && __firebase_config)
+                    ? (typeof __firebase_config === 'string' ? JSON.parse(__firebase_config) : __firebase_config)
+                    : defaultFirebaseConfig;
+                const appId = typeof __app_id !== 'undefined' ? __app_id : 'mimis-tentacion';
+
+                const app = initializeApp(firebaseConfig);
+                const auth = getAuth(app);
+                const db = getFirestore(app);
+
+                // Autenticación obligatoria antes de consultar la nube
+                if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+                    await signInWithCustomToken(auth, __initial_auth_token);
+                } else {
+                    await signInAnonymously(auth);
+                }
+
+                const user = auth.currentUser;
+                if (!user) return;
+
+                // Ruta pública compartida para todos los clientes y la dueña
+                const storeDocRef = doc(db, 'artifacts', appId, 'public', 'data', 'store_config', 'main');
+
+                // Exponer función global para guardar en la nube cuando la dueña edita algo
+                window.syncStoreConfigToCloud = async function(payload) {
+                    if (!auth.currentUser) return false;
+                    try {
+                        await setDoc(storeDocRef, {
+                            ...payload,
+                            updatedAt: new Date().toISOString()
+                        }, { merge: true });
+                        return true;
+                    } catch (err) {
+                        console.error('Error sincronizando con la nube:', err);
+                        return false;
+                    }
+                };
+
+                // Escuchar cambios en tiempo real para que todos los celulares se actualicen al instante
+                onSnapshot(storeDocRef, (snapshot) => {
+                    if (!snapshot.exists()) return;
+                    const cloudData = snapshot.data();
+                    if (typeof window.applyCloudStoreData === 'function') {
+                        window.applyCloudStoreData(cloudData);
+                    }
+                }, (error) => {
+                    console.error('Error escuchando cambios en tiempo real:', error);
+                });
+            } catch (e) {
+                console.warn('Modo local activo (sin configuración en la nube):', e);
+            }
+        }
+
+        initCloudSync();
+    </script>
+
+    <!-- ========================================== -->
+    <!-- LÓGICA JAVASCRIPT DE LA TIENDA             -->
+    <!-- ========================================== -->
+    <script>
+        function safeCreateIcons() {
+            try {
+                if (typeof lucide !== 'undefined' && typeof lucide.createIcons === 'function') {
+                    lucide.createIcons();
+                }
+            } catch (e) {
+                console.warn('Lucide no disponible:', e);
+            }
+        }
+
+        function escapeHTML(str) {
+            if (str === null || str === undefined) return '';
+            return String(str)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        // Catálogo inicial
+        let products = [
+            {
+                id: 'p1',
+                name: 'Alfajor Clásico de Manjar',
+                price: 1200,
+                category: 'Alfajores',
+                unit: 'Unidad (75g)',
+                desc: 'Dos galletas artesanales suaves con abundante manjar casero y toque de coco rallado.',
+                image: '',
+                imgZoom: 100,
+                imgX: 50,
+                imgY: 50
+            },
+            {
+                id: 'p2',
+                name: 'Alfajor Bañado en Chocolate',
+                price: 1500,
+                category: 'Alfajores',
+                unit: 'Unidad (85g)',
+                desc: 'Relleno de manjar cremoso y cubierto con chocolate semi-amargo artesanal.',
+                image: '',
+                imgZoom: 100,
+                imgX: 50,
+                imgY: 50
+            },
+            {
+                id: 'p3',
+                name: 'Pack 6 Cuchuflís Tradicionales',
+                price: 2500,
+                category: 'Cuchuflís',
+                unit: 'Bolsa 6 unidades',
+                desc: 'Barquillos crujientes recién horneados rellenos de punta a punta con manjar.',
+                image: '',
+                imgZoom: 100,
+                imgX: 50,
+                imgY: 50
+            },
+            {
+                id: 'p4',
+                name: 'Pack 6 Cuchuflís Bañados',
+                price: 3200,
+                category: 'Cuchuflís',
+                unit: 'Bolsa 6 unidades',
+                desc: 'Nuestros cuchuflís crujientes bañados en chocolate de leche y chispas.',
+                image: '',
+                imgZoom: 100,
+                imgX: 50,
+                imgY: 50
+            },
+            {
+                id: 'p5',
+                name: 'Caja Regalo "Tentación Mixta"',
+                price: 6800,
+                category: 'Cajas y Regalos',
+                unit: '4 Alfajores + 6 Cuchuflís',
+                desc: 'Presentación especial con cinta y tarjeta personalizada para regalar amor.',
+                image: '',
+                imgZoom: 100,
+                imgX: 50,
+                imgY: 50
+            }
+        ];
+
+        // Estado global
+        const CONFIG_VERSION = 2;
+        let cart = [];
+        let currentCategory = 'Todos';
+        let isAdminMode = false;
+        let selectedPayment = 'cash';
+        let wantsDelivery = false;
+        let selectedDeliverySector = '';
+        let selectedDeliveryFee = 0;
+        let receiptVerificationResult = null;
+        let receiptVerifiedForTotal = null;
+        let manualReceiptOverride = false;
+        let currentVerificationToken = 0;
+        let usedReceiptHashes = [];
+        let toastTimeoutId = null;
+        let pendingWhatsAppOrder = null;
+        let isSubmittingOrder = false;
+        let lastCheckoutTotal = null;
+        let confirmDiscardPending = false;
+        let pendingDeleteProductId = null;
+        let pendingDeleteOfferId = null;
+
+        // Temporizador de 20 minutos para transferencia basado en marca de tiempo real
+        const TRANSFER_TIME_LIMIT_SECONDS = 20 * 60;
+        let transferDeadlineTimestamp = null;
+        let transferSecondsRemaining = TRANSFER_TIME_LIMIT_SECONDS;
+        let transferTimerInterval = null;
+        let isTransferExpired = false;
+
+        // Hash SHA-256 para contraseña de dueña (inicial: 1234)
+        let ownerPasswordHash = '03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4';
+
+        // Implementación SHA-256 pura como respaldo para contextos http:// sin crypto.subtle
+        function sha256FallbackPure(ascii) {
+            function rightRotate(value, amount) {
+                return (value >>> amount) | (value << (32 - amount));
+            }
+            const maxWord = Math.pow(2, 32);
+            let result = '';
+            const words = [];
+            const asciiBitLength = ascii.length * 8;
+            const hash = [
+                0x6a09e667, 0xbb67ae85, 0x3c6ef372, 0xa54ff53a,
+                0x510e527f, 0x9b05688c, 0x1f83d9ab, 0x5be0cd19
+            ];
+            const k = [
+                0x428a2f98, 0x71374491, 0xb5c0fbcf, 0xe9b5dba5, 0x3956c25b, 0x59f111f1, 0x923f82a4, 0xab1c5ed5,
+                0xd807aa98, 0x12835b01, 0x243185be, 0x550c7dc3, 0x72be5d74, 0x80deb1fe, 0x9bdc06a7, 0xc19bf174,
+                0xe49b69c1, 0xefbe4786, 0x0fc19dc6, 0x240ca1cc, 0x2de92c6f, 0x4a7484aa, 0x5cb0a9dc, 0x76f988da,
+                0x983e5152, 0xa831c66d, 0xb00327c8, 0xbf597fc7, 0xc6e00bf3, 0xd5a79147, 0x06ca6351, 0x14292967,
+                0x27b70a85, 0x2e1b2138, 0x4d2c6dfc, 0x53380d13, 0x650a7354, 0x766a0abb, 0x81c2c92e, 0x92722c85,
+                0xa2bfe8a1, 0xa81a664b, 0xc24b8b70, 0xc76c51a3, 0xd192e819, 0xd6990624, 0xf40e3585, 0x106aa070,
+                0x19a4c116, 0x1e376c08, 0x2748774c, 0x34b0bcb5, 0x391c0cb3, 0x4ed8aa4a, 0x5b9cca4f, 0x682e6ff3,
+                0x748f82ee, 0x78a5636f, 0x84c87814, 0x8cc70208, 0x90befffa, 0xa4506ceb, 0xbef9a3f7, 0xc67178f2
+            ];
+            ascii += '\x80';
+            while (ascii.length % 64 - 56) ascii += '\x00';
+            for (let i = 0; i < ascii.length; i++) {
+                const j = ascii.charCodeAt(i);
+                words[i >> 2] |= j << ((3 - i) % 4) * 8;
+            }
+            words[words.length] = ((asciiBitLength / maxWord) | 0);
+            words[words.length] = (asciiBitLength);
+            for (let j = 0; j < words.length;) {
+                const w = words.slice(j, j += 16);
+                const oldHash = hash.slice(0);
+                for (let i = 0; i < 64; i++) {
+                    const w15 = w[i - 15], w2 = w[i - 2];
+                    const a = hash[0], e = hash[4];
+                    const temp1 = hash[7]
+                        + (rightRotate(e, 6) ^ rightRotate(e, 11) ^ rightRotate(e, 25))
+                        + ((e & hash[5]) ^ ((~e) & hash[6]))
+                        + k[i]
+                        + (w[i] = (i < 16) ? w[i] : (
+                            w[i - 16]
+                            + (rightRotate(w15, 7) ^ rightRotate(w15, 18) ^ (w15 >>> 3))
+                            + w[i - 7]
+                            + (rightRotate(w2, 17) ^ rightRotate(w2, 19) ^ (w2 >>> 10))
+                        ) | 0);
+                    const temp2 = (rightRotate(a, 2) ^ rightRotate(a, 13) ^ rightRotate(a, 22))
+                        + ((a & hash[1]) ^ (a & hash[2]) ^ (hash[1] & hash[2]));
+                    hash.unshift((temp1 + temp2) | 0);
+                    hash[4] = (hash[4] + temp1) | 0;
+                    hash.pop();
+                }
+                for (let i = 0; i < 8; i++) hash[i] = (hash[i] + oldHash[i]) | 0;
+            }
+            for (let i = 0; i < 8; i++) {
+                for (let j = 3; j + 1; j--) {
+                    const b = (hash[i] >> (j * 8)) & 255;
+                    result += ((b < 16) ? '0' : '') + b.toString(16);
+                }
+            }
+            return result;
+        }
+
+        async function sha256Text(text) {
+            if (window.crypto && window.crypto.subtle && window.TextEncoder) {
+                const msgBuffer = new TextEncoder().encode(text);
+                const hashBuffer = await crypto.subtle.digest('SHA-256', msgBuffer);
+                const hashArray = Array.from(new Uint8Array(hashBuffer));
+                return hashArray.map(b => b.toString(16).padStart(2, '0')).join('');
+            }
+            const utf8 = unescape(encodeURIComponent(text));
+            return sha256FallbackPure(utf8);
+        }
+
+        // Datos de la tienda, recepción externa y transferencia
+        let bankSettings = {
+            storeName: "Mimi's Tentación",
+            whatsappNumber: '56912345678',
+            webhookUrl: '',
+            logoImage: '',
+            holder: "Camila González",
+            rut: "18.456.789-2",
+            bank: "BancoEstado",
+            accountType: "CuentaRUT / Vista",
+            accountNumber: "18456789",
+            email: "pedidos@mimistentacion.cl"
+        };
+
+        // Banners del carrusel superior
+        let offers = [
+            {
+                id: 'of1',
+                badge: 'DETALLES HECHOS CON AMOR',
+                title: "Mimi's Tentación",
+                subtitle: 'Alfajores y cuchuflís artesanales hechos en casa con recetas tradicionales.',
+                theme: 'brand',
+                image: '',
+                imgFit: 'cover',
+                imgZoom: 100,
+                imgX: 50,
+                imgY: 50
+            },
+            {
+                id: 'of2',
+                badge: 'PROMO DULCE DE LA SEMANA',
+                title: 'Pack 12 Cuchuflís + 2 Alfajores',
+                subtitle: 'Lleva el combo familiar recién horneado con manjar casero por solo $5.500.',
+                theme: 'emerald',
+                image: '',
+                imgFit: 'cover',
+                imgZoom: 100,
+                imgX: 50,
+                imgY: 50
+            },
+            {
+                id: 'of3',
+                badge: 'CAJAS PARA REGALAR',
+                title: 'Sorprende con Dulzura Artesanal',
+                subtitle: 'Armamos cajitas personalizadas con dedicatoria para cumpleaños y fechas especiales.',
+                theme: 'terracotta',
+                image: '',
+                imgFit: 'cover',
+                imgZoom: 100,
+                imgX: 50,
+                imgY: 50
+            }
+        ];
+
+        let currentOfferIndex = 0;
+        let offerAutoplayInterval = null;
+        let currentOfferImgFit = 'cover';
+
+        function formatPrice(value) {
+            return '$' + Number(value).toLocaleString('es-CL');
+        }
+
+        // Mostrar notificación toast sin cortarse entre mensajes seguidos
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            const toastMsg = document.getElementById('toast-msg');
+            if (!toast || !toastMsg) return;
+            toastMsg.textContent = message;
+            toast.classList.remove('hidden');
+            if (toastTimeoutId) clearTimeout(toastTimeoutId);
+            toastTimeoutId = setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 3000);
+        }
+
+        function getOfferGradient(theme) {
+            if (theme === 'terracotta') return 'from-[#E98573] via-[#d8705d] to-[#54372E]';
+            if (theme === 'gold') return 'from-[#D6A653] via-[#b88635] to-[#54372E]';
+            if (theme === 'brand') return 'bg-white';
+            return 'from-[#0F4D46] via-[#136057] to-[#0a3833]';
+        }
+
+        function getBrandBannerHTML(offer) {
+            return `
+                <div class="w-full h-full bg-white p-2 sm:p-3 flex items-center justify-center">
+                    <div class="relative w-full h-full rounded-2xl border-2 border-[#D6A653] flex items-center justify-center overflow-hidden">
+                        <div class="absolute inset-1.5 rounded-xl border border-[#D6A653]/80 pointer-events-none"></div>
+
+                        <svg viewBox="0 0 110 180" class="h-[88%] w-auto shrink-0 hidden sm:block" aria-hidden="true">
+                            <path d="M 88,16 C 32,54 32,126 88,164" fill="none" stroke="#0F4D46" stroke-width="2.4" stroke-linecap="round"/>
+                            <path d="M 73,30 Q 52,25 46,36 Q 62,40 73,30 Z" fill="#B7C9B5" stroke="#0F4D46" stroke-width="1.2"/>
+                            <path d="M 55,56 Q 32,52 27,64 Q 44,68 55,56 Z" fill="#B7C9B5" stroke="#0F4D46" stroke-width="1.2"/>
+                            <path d="M 46,90 Q 22,88 20,101 Q 38,103 46,90 Z" fill="#B7C9B5" stroke="#0F4D46" stroke-width="1.2"/>
+                            <path d="M 55,124 Q 33,127 32,139 Q 48,136 55,124 Z" fill="#B7C9B5" stroke="#0F4D46" stroke-width="1.2"/>
+                            <path d="M 74,150 Q 56,156 58,167 Q 71,161 74,150 Z" fill="#B7C9B5" stroke="#0F4D46" stroke-width="1.2"/>
+                            <circle cx="80" cy="44" r="2.2" fill="#D6A653"/>
+                            <circle cx="66" cy="74" r="2.2" fill="#D6A653"/>
+                            <circle cx="67" cy="108" r="2.2" fill="#D6A653"/>
+                            <circle cx="81" cy="138" r="2.2" fill="#D6A653"/>
+                        </svg>
+
+                        <div class="text-center px-3 sm:px-6 z-10 flex flex-col items-center">
+                            <div class="relative inline-flex items-center justify-center">
+                                <span class="font-script text-7xl sm:text-8xl leading-none select-none bg-gradient-to-b from-[#E98573] via-[#d36d5b] to-[#8C4337] bg-clip-text text-transparent">
+                                    MT
+                                </span>
+                                <span class="text-[#E98573] text-sm sm:text-base ml-1 -mt-6">♥</span>
+                            </div>
+                            <div class="flex items-center gap-1.5 mt-1 sm:mt-1.5">
+                                <span class="text-[#E98573] text-xs sm:text-sm">♥</span>
+                                <p class="text-[10px] sm:text-sm font-bold tracking-[0.22em] sm:tracking-[0.28em] text-[#54372E] uppercase">
+                                    ${escapeHTML(offer.badge || 'DETALLES HECHOS CON AMOR')}
+                                </p>
+                            </div>
+                        </div>
+
+                        <svg viewBox="0 0 110 180" class="h-[88%] w-auto shrink-0 hidden sm:block" aria-hidden="true">
+                            <path d="M 22,16 C 78,54 78,126 22,164" fill="none" stroke="#0F4D46" stroke-width="2.4" stroke-linecap="round"/>
+                            <path d="M 37,30 Q 58,25 64,36 Q 48,40 37,30 Z" fill="#B7C9B5" stroke="#0F4D46" stroke-width="1.2"/>
+                            <path d="M 55,56 Q 78,52 83,64 Q 66,68 55,56 Z" fill="#B7C9B5" stroke="#0F4D46" stroke-width="1.2"/>
+                            <path d="M 64,90 Q 88,88 90,101 Q 72,103 64,90 Z" fill="#B7C9B5" stroke="#0F4D46" stroke-width="1.2"/>
+                            <path d="M 55,124 Q 77,127 78,139 Q 62,136 55,124 Z" fill="#B7C9B5" stroke="#0F4D46" stroke-width="1.2"/>
+                            <path d="M 36,150 Q 54,156 52,167 Q 39,161 36,150 Z" fill="#B7C9B5" stroke="#0F4D46" stroke-width="1.2"/>
+                            <circle cx="30" cy="44" r="2.2" fill="#D6A653"/>
+                            <circle cx="44" cy="74" r="2.2" fill="#D6A653"/>
+                            <circle cx="43" cy="108" r="2.2" fill="#D6A653"/>
+                            <circle cx="29" cy="138" r="2.2" fill="#D6A653"/>
+                        </svg>
+                    </div>
+                </div>
+            `;
+        }
+
+        // ==========================================
+        // CARRUSEL DE OFERTAS (SIN PARPADEO)
+        // ==========================================
+        function renderOffersCarousel() {
+            const container = document.getElementById('offers-carousel');
+            const dotsContainer = document.getElementById('offers-dots');
+            if (!container || !dotsContainer) return;
+
+            if (offers.length === 0) {
+                container.innerHTML = '';
+                dotsContainer.innerHTML = '';
+                return;
+            }
+
+            if (currentOfferIndex >= offers.length) currentOfferIndex = 0;
+
+            container.innerHTML = offers.map((offer, idx) => {
+                const isActive = idx === currentOfferIndex;
+                const fitClass = (offer.imgFit || 'cover') === 'contain' ? 'object-contain' : 'object-contain sm:object-cover';
+                const imgPos = `${offer.imgX ?? 50}% ${offer.imgY ?? 50}%`;
+                const imgScale = (offer.imgZoom ?? 100) / 100;
+                const isBrand = offer.theme === 'brand' && !offer.image;
+
+                return `
+                    <div data-slide-idx="${idx}" class="offer-slide-item absolute inset-0 transition-opacity duration-500 ${isActive ? 'opacity-100 z-10' : 'opacity-0 pointer-events-none z-0'}">
+                        ${isBrand ? getBrandBannerHTML(offer) : offer.image ? `
+                            <div class="absolute inset-0 bg-[#FFF8EF]">
+                                <img src="${offer.image}" alt="${escapeHTML(offer.title)}" class="w-full h-full ${fitClass}" style="object-position: ${imgPos}; transform: scale(${imgScale});">
+                            </div>
+                        ` : `
+                            <div class="w-full h-full bg-gradient-to-r ${getOfferGradient(offer.theme)} text-[#FFF8EF] p-6 sm:p-10 flex flex-col justify-center">
+                                <div class="max-w-2xl space-y-2.5 sm:space-y-3">
+                                    ${offer.badge ? `
+                                        <span class="inline-block bg-white/15 backdrop-blur-xs text-[#FFF8EF] text-[10px] sm:text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-full">
+                                            ${escapeHTML(offer.badge)}
+                                        </span>
+                                    ` : ''}
+                                    ${offer.title ? `
+                                        <h2 class="font-serif-brand text-2xl sm:text-4xl font-bold leading-tight">
+                                            ${escapeHTML(offer.title)}
+                                        </h2>
+                                    ` : ''}
+                                    ${offer.subtitle ? `
+                                        <p class="text-xs sm:text-base text-[#FFF8EF]/90 max-w-xl leading-relaxed">
+                                            ${escapeHTML(offer.subtitle)}
+                                        </p>
+                                    ` : ''}
+                                </div>
+                            </div>
+                        `}
+                    </div>
+                `;
+            }).join('');
+
+            dotsContainer.innerHTML = offers.map((_, idx) => `
+                <button data-dot-idx="${idx}" onclick="goToOfferSlide(${idx})" aria-label="Ir a oferta ${idx + 1}" class="offer-dot-item h-2 rounded-full transition-all ${idx === currentOfferIndex ? 'w-6 bg-[#E98573]' : 'w-2 bg-[#54372E]/35 hover:bg-[#54372E]/60'}"></button>
+            `).join('');
+
+            safeCreateIcons();
+        }
+
+        function updateOfferCarouselActiveState() {
+            const slides = document.querySelectorAll('.offer-slide-item');
+            const dots = document.querySelectorAll('.offer-dot-item');
+            if (slides.length !== offers.length) {
+                renderOffersCarousel();
+                return;
+            }
+            slides.forEach((slide, idx) => {
+                const isActive = idx === currentOfferIndex;
+                slide.className = `offer-slide-item absolute inset-0 transition-opacity duration-500 ${isActive ? 'opacity-100 z-10' : 'opacity-0 pointer-events-none z-0'}`;
+            });
+            dots.forEach((dot, idx) => {
+                const isActive = idx === currentOfferIndex;
+                dot.className = `offer-dot-item h-2 rounded-full transition-all ${isActive ? 'w-6 bg-[#E98573]' : 'w-2 bg-[#54372E]/35 hover:bg-[#54372E]/60'}`;
+            });
+        }
+
+        function nextOfferSlide() {
+            if (offers.length <= 1) return;
+            currentOfferIndex = (currentOfferIndex + 1) % offers.length;
+            updateOfferCarouselActiveState();
+        }
+
+        function prevOfferSlide() {
+            if (offers.length <= 1) return;
+            currentOfferIndex = (currentOfferIndex - 1 + offers.length) % offers.length;
+            updateOfferCarouselActiveState();
+        }
+
+        function goToOfferSlide(index) {
+            currentOfferIndex = index;
+            updateOfferCarouselActiveState();
+            startOffersAutoplay();
+        }
+
+        function startOffersAutoplay() {
+            if (offerAutoplayInterval) clearInterval(offerAutoplayInterval);
+            if (offers.length > 1) {
+                offerAutoplayInterval = setInterval(nextOfferSlide, 5500);
+            }
+        }
+
+        let touchStartX = 0;
+        const carouselEl = document.getElementById('offers-carousel');
+        if (carouselEl) {
+            carouselEl.addEventListener('mouseenter', () => {
+                if (offerAutoplayInterval) clearInterval(offerAutoplayInterval);
+            });
+            carouselEl.addEventListener('mouseleave', () => {
+                startOffersAutoplay();
+            });
+            carouselEl.addEventListener('touchstart', (e) => {
+                touchStartX = e.changedTouches[0].screenX;
+                if (offerAutoplayInterval) clearInterval(offerAutoplayInterval);
+            }, { passive: true });
+            carouselEl.addEventListener('touchend', (e) => {
+                const diff = e.changedTouches[0].screenX - touchStartX;
+                if (Math.abs(diff) > 40) {
+                    if (diff < 0) nextOfferSlide();
+                    else prevOfferSlide();
+                }
+                startOffersAutoplay();
+            }, { passive: true });
+        }
+
+        // ==========================================
+        // RENDERIZAR PRODUCTOS EN LA TIENDA
+        // ==========================================
+        function renderStoreProducts() {
+            const grid = document.getElementById('products-grid');
+            const countLabel = document.getElementById('products-count-label');
+
+            const filtered = currentCategory === 'Todos'
+                ? products
+                : products.filter(p => p.category === currentCategory);
+
+            countLabel.textContent = `Mostrando ${filtered.length} ${filtered.length === 1 ? 'producto' : 'productos'}`;
+
+            if (filtered.length === 0) {
+                grid.innerHTML = `
+                    <div class="col-span-full bg-white rounded-3xl p-10 text-center border border-[#B7C9B5]/60">
+                        <p class="text-[#0F4D46] font-bold text-lg">Aún no hay productos en esta categoría</p>
+                        <p class="text-sm text-[#54372E]/75 mt-1">Vuelve pronto o selecciona "Todos los Dulces".</p>
+                    </div>
+                `;
+                return;
+            }
+
+            grid.innerHTML = filtered.map(prod => `
+                <article class="bg-white rounded-3xl border border-[#B7C9B5]/70 overflow-hidden shadow-xs hover:shadow-md transition flex flex-col justify-between group">
+                    <div>
+                        <div class="relative h-48 bg-gradient-to-br from-[#FFF8EF] via-[#B7C9B5]/25 to-[#E98573]/15 flex items-center justify-center overflow-hidden">
+                            <span class="absolute top-3 left-3 z-10 bg-white/95 text-[#0F4D46] text-[11px] font-semibold px-3 py-1 rounded-full border border-[#B7C9B5]/60 shadow-2xs">
+                                ${escapeHTML(prod.category)}
+                            </span>
+                            ${prod.image
+                                ? `<img src="${prod.image}" alt="${escapeHTML(prod.name)}" class="w-full h-full object-cover transition-transform duration-300" style="object-position: ${prod.imgX ?? 50}% ${prod.imgY ?? 50}%; transform: scale(${(prod.imgZoom ?? 100) / 100});">`
+                                : `<div class="w-24 h-24 rounded-full bg-white/85 border border-[#D6A653]/40 flex items-center justify-center shadow-xs group-hover:scale-105 transition">
+                                    <i data-lucide="${prod.category === 'Cuchuflís' ? 'sparkles' : prod.category === 'Cajas y Regalos' ? 'gift' : 'cookie'}" class="w-11 h-11 text-[#D6A653]"></i>
+                                   </div>`
+                            }
+                        </div>
+
+                        <div class="p-5 pb-3">
+                            <div class="flex items-start justify-between gap-2">
+                                <h3 class="font-bold text-lg text-[#0F4D46] leading-snug">${escapeHTML(prod.name)}</h3>
+                                <span class="font-bold text-lg text-[#E98573] shrink-0">${formatPrice(prod.price)}</span>
+                            </div>
+                            <p class="text-xs font-medium text-[#54372E]/65 mt-0.5">${escapeHTML(prod.unit || 'Artesanal')}</p>
+                            <p class="text-xs sm:text-sm text-[#54372E]/85 mt-2.5 line-clamp-2 leading-relaxed">
+                                ${escapeHTML(prod.desc || 'Preparado artesanalmente con ingredientes frescos y manjar casero.')}
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="p-5 pt-2 flex items-center gap-2.5">
+                        <div class="flex items-center border border-[#B7C9B5] rounded-full bg-[#FFF8EF] px-2 py-1">
+                            <button onclick="changeCardQty('${prod.id}', -1)" class="w-7 h-7 rounded-full hover:bg-[#B7C9B5]/35 text-[#0F4D46] font-bold flex items-center justify-center transition">-</button>
+                            <span id="card-qty-${prod.id}" class="w-7 text-center text-sm font-bold text-[#54372E]">1</span>
+                            <button onclick="changeCardQty('${prod.id}', 1)" class="w-7 h-7 rounded-full hover:bg-[#B7C9B5]/35 text-[#0F4D46] font-bold flex items-center justify-center transition">+</button>
+                        </div>
+
+                        <button onclick="addToCart('${prod.id}')" class="flex-1 py-2.5 px-4 rounded-full bg-[#0F4D46] hover:bg-[#0F4D46]/90 text-[#FFF8EF] text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-1.5 shadow-2xs">
+                            <i data-lucide="plus" class="w-4 h-4 text-[#E98573]"></i>
+                            <span>Agregar</span>
+                        </button>
+                    </div>
+                </article>
+            `).join('');
+
+            safeCreateIcons();
+        }
+
+        function filterCategory(cat) {
+            currentCategory = cat;
+            document.querySelectorAll('.cat-btn').forEach(btn => {
+                if (btn.dataset.cat === cat) {
+                    btn.className = 'cat-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-[#0F4D46] text-[#FFF8EF] shadow-xs transition';
+                } else {
+                    btn.className = 'cat-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white border border-[#B7C9B5] text-[#54372E] hover:bg-[#B7C9B5]/25 transition';
+                }
+            });
+            renderStoreProducts();
+        }
+
+        function changeCardQty(prodId, delta) {
+            const el = document.getElementById(`card-qty-${prodId}`);
+            if (!el) return;
+            let val = parseInt(el.textContent, 10) || 1;
+            val = Math.max(1, val + delta);
+            el.textContent = val;
+        }
+
+        // ==========================================
+        // FUNCIONES DEL CARRITO Y PAGO
+        // ==========================================
+        function getHydratedCartItems() {
+            return cart
+                .map(entry => {
+                    const prod = products.find(p => p.id === entry.id);
+                    return prod ? { ...prod, qty: entry.qty } : null;
+                })
+                .filter(Boolean);
+        }
+
+        function addToCart(productId) {
+            const product = products.find(p => p.id === productId);
+            if (!product) return;
+
+            const qtyEl = document.getElementById(`card-qty-${productId}`);
+            const qtyToAdd = qtyEl ? (parseInt(qtyEl.textContent, 10) || 1) : 1;
+
+            const existing = cart.find(item => item.id === productId);
+            if (existing) {
+                existing.qty += qtyToAdd;
+            } else {
+                cart.push({ id: productId, qty: qtyToAdd });
+            }
+
+            if (qtyEl) qtyEl.textContent = '1';
+
+            updateCartBadge();
+            saveClientState();
+            showToast(`Agregado: ${qtyToAdd}x ${product.name}`);
+        }
+
+        function updateCartQty(productId, delta) {
+            const index = cart.findIndex(item => item.id === productId);
+            if (index === -1) return;
+
+            cart[index].qty += delta;
+            if (cart[index].qty <= 0) {
+                cart.splice(index, 1);
+            }
+            transferDeadlineTimestamp = null;
+            updateCartBadge();
+            saveClientState();
+            renderCartItems();
+        }
+
+        function updateCartBadge() {
+            const totalItems = getHydratedCartItems().reduce((sum, item) => sum + item.qty, 0);
+            document.getElementById('cart-badge').textContent = totalItems;
+        }
+
+        function getCartTotal() {
+            return getHydratedCartItems().reduce((sum, item) => sum + (item.price * item.qty), 0);
+        }
+
+        function getFinalOrderTotal() {
+            return getCartTotal() + (wantsDelivery ? selectedDeliveryFee : 0);
+        }
+
+        function updateCheckoutTotalsDisplay() {
+            const subtotal = getCartTotal();
+            const finalTotal = getFinalOrderTotal();
+            const totalChanged = lastCheckoutTotal !== null && lastCheckoutTotal !== finalTotal;
+            lastCheckoutTotal = finalTotal;
+
+            const subEl = document.getElementById('checkout-subtotal-display');
+            const delRow = document.getElementById('checkout-delivery-row');
+            const delLbl = document.getElementById('checkout-delivery-label');
+            const delFeeEl = document.getElementById('checkout-delivery-fee');
+            const totEl = document.getElementById('checkout-total-display');
+
+            if (subEl) subEl.textContent = formatPrice(subtotal);
+            if (delRow && delLbl && delFeeEl) {
+                if (wantsDelivery) {
+                    delRow.classList.remove('hidden');
+                    delLbl.textContent = selectedDeliverySector ? `Delivery (${selectedDeliverySector}):` : 'Delivery (elige sector):';
+                    delFeeEl.textContent = selectedDeliveryFee > 0 ? formatPrice(selectedDeliveryFee) : '$0';
+                } else {
+                    delRow.classList.add('hidden');
+                }
+            }
+            if (totEl) totEl.textContent = formatPrice(finalTotal);
+
+            const existingReceipt = document.getElementById('transfer-receipt-data')?.value;
+            if (existingReceipt && selectedPayment === 'transfer' && !manualReceiptOverride && totalChanged) {
+                currentVerificationToken++;
+                verifyTransferReceiptWithAI(existingReceipt, finalTotal);
+            }
+        }
+
+        function selectDeliveryOption(enableDelivery) {
+            wantsDelivery = enableDelivery;
+            const noBtn = document.getElementById('deliv-no-btn');
+            const yesBtn = document.getElementById('deliv-yes-btn');
+            const sectorBox = document.getElementById('delivery-sector-box');
+
+            if (enableDelivery) {
+                yesBtn.className = 'p-3 rounded-2xl border-2 border-[#0F4D46] bg-[#0F4D46]/10 text-[#0F4D46] flex flex-col items-center gap-1 transition';
+                noBtn.className = 'p-3 rounded-2xl border border-[#B7C9B5] bg-white text-[#54372E] flex flex-col items-center gap-1 transition';
+                sectorBox.classList.remove('hidden');
+            } else {
+                noBtn.className = 'p-3 rounded-2xl border-2 border-[#0F4D46] bg-[#0F4D46]/10 text-[#0F4D46] flex flex-col items-center gap-1 transition';
+                yesBtn.className = 'p-3 rounded-2xl border border-[#B7C9B5] bg-white text-[#54372E] flex flex-col items-center gap-1 transition';
+                sectorBox.classList.add('hidden');
+                selectedDeliverySector = '';
+                selectedDeliveryFee = 0;
+                const ahBtn = document.getElementById('sector-ah-btn');
+                const iqqBtn = document.getElementById('sector-iqq-btn');
+                if (ahBtn) ahBtn.className = 'p-2.5 rounded-xl border border-[#B7C9B5] bg-[#FFF8EF] text-[#54372E] flex flex-col items-center text-center transition';
+                if (iqqBtn) iqqBtn.className = 'p-2.5 rounded-xl border border-[#B7C9B5] bg-[#FFF8EF] text-[#54372E] flex flex-col items-center text-center transition';
+            }
+
+            updateCheckoutTotalsDisplay();
+        }
+
+        function selectDeliverySector(sector, fee) {
+            selectedDeliverySector = sector;
+            selectedDeliveryFee = fee;
+            const ahBtn = document.getElementById('sector-ah-btn');
+            const iqqBtn = document.getElementById('sector-iqq-btn');
+            const sectorBox = document.getElementById('delivery-sector-box');
+            if (sectorBox) sectorBox.classList.remove('border-[#E98573]', 'ring-2', 'ring-[#E98573]/30');
+
+            if (sector === 'Alto Hospicio') {
+                ahBtn.className = 'p-2.5 rounded-xl border-2 border-[#0F4D46] bg-[#0F4D46]/10 text-[#0F4D46] flex flex-col items-center text-center transition';
+                iqqBtn.className = 'p-2.5 rounded-xl border border-[#B7C9B5] bg-[#FFF8EF] text-[#54372E] flex flex-col items-center text-center transition';
+            } else {
+                iqqBtn.className = 'p-2.5 rounded-xl border-2 border-[#0F4D46] bg-[#0F4D46]/10 text-[#0F4D46] flex flex-col items-center text-center transition';
+                ahBtn.className = 'p-2.5 rounded-xl border border-[#B7C9B5] bg-[#FFF8EF] text-[#54372E] flex flex-col items-center text-center transition';
+            }
+
+            updateCheckoutTotalsDisplay();
+        }
+
+        function isPendingOrderExpired(order) {
+            if (!order || !order.createdAt) return false;
+            const ageMs = Date.now() - new Date(order.createdAt).getTime();
+            return ageMs > 3 * 60 * 60 * 1000;
+        }
+
+        function toggleCart(open) {
+            const overlay = document.getElementById('cart-overlay');
+            if (open) {
+                overlay.classList.remove('hidden');
+                document.body.classList.add('overflow-hidden');
+                if (pendingWhatsAppOrder && isPendingOrderExpired(pendingWhatsAppOrder)) {
+                    pendingWhatsAppOrder = null;
+                    saveClientState();
+                }
+                if (pendingWhatsAppOrder && getHydratedCartItems().length === 0) {
+                    renderPendingOrderStep();
+                    return;
+                }
+                backToCartItems();
+            } else {
+                stopTransferTimer();
+                overlay.classList.add('hidden');
+                document.body.classList.remove('overflow-hidden');
+            }
+        }
+
+        function backToCartItems() {
+            stopTransferTimer();
+            document.getElementById('drawer-title').textContent = 'Tu Carrito';
+            document.getElementById('cart-step-items').classList.remove('hidden');
+            document.getElementById('cart-step-payment').classList.add('hidden');
+            document.getElementById('cart-step-success').classList.add('hidden');
+            renderCartItems();
+        }
+
+        function renderCartItems() {
+            const container = document.getElementById('cart-items-container');
+            const footer = document.getElementById('cart-footer');
+            const totalPriceEl = document.getElementById('cart-total-price');
+            const pendingBanner = document.getElementById('pending-order-banner');
+            const hydratedItems = getHydratedCartItems();
+
+            if (pendingBanner) {
+                if (pendingWhatsAppOrder && !isPendingOrderExpired(pendingWhatsAppOrder)) {
+                    pendingBanner.classList.remove('hidden');
+                } else {
+                    pendingBanner.classList.add('hidden');
+                }
+            }
+
+            if (hydratedItems.length === 0) {
+                footer.classList.add('hidden');
+                container.innerHTML = `
+                    <div class="text-center py-12 space-y-3">
+                        <div class="w-14 h-14 rounded-full bg-[#B7C9B5]/30 text-[#0F4D46] flex items-center justify-center mx-auto">
+                            <i data-lucide="shopping-bag" class="w-7 h-7"></i>
+                        </div>
+                        <h4 class="font-bold text-[#0F4D46]">Tu carrito está vacío</h4>
+                        <p class="text-xs text-[#54372E]/75">Agrega ricos alfajores o cuchuflís para hacer tu pedido.</p>
+                    </div>
+                `;
+                safeCreateIcons();
+                return;
+            }
+
+            footer.classList.remove('hidden');
+            totalPriceEl.textContent = formatPrice(getCartTotal());
+
+            container.innerHTML = hydratedItems.map(item => `
+                <div class="bg-white p-3.5 rounded-2xl border border-[#B7C9B5]/70 flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3 min-w-0">
+                        <div class="w-12 h-12 rounded-xl bg-[#FFF8EF] border border-[#B7C9B5]/60 flex items-center justify-center shrink-0 overflow-hidden">
+                            ${item.image
+                                ? `<img src="${item.image}" alt="${escapeHTML(item.name)}" class="w-full h-full object-cover">`
+                                : `<i data-lucide="cookie" class="w-6 h-6 text-[#D6A653]"></i>`
+                            }
+                        </div>
+                        <div class="truncate">
+                            <h4 class="text-sm font-bold text-[#0F4D46] truncate">${escapeHTML(item.name)}</h4>
+                            <p class="text-xs text-[#54372E]/75">${formatPrice(item.price)} c/u</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-2 shrink-0">
+                        <button onclick="updateCartQty('${item.id}', -1)" class="w-7 h-7 rounded-lg bg-[#FFF8EF] border border-[#B7C9B5] hover:bg-[#B7C9B5]/30 text-[#0F4D46] font-bold flex items-center justify-center">-</button>
+                        <span class="text-sm font-bold w-5 text-center text-[#54372E]">${item.qty}</span>
+                        <button onclick="updateCartQty('${item.id}', 1)" class="w-7 h-7 rounded-lg bg-[#B7C9B5]/35 hover:bg-[#B7C9B5]/55 text-[#0F4D46] font-bold flex items-center justify-center">+</button>
+                    </div>
+                </div>
+            `).join('');
+
+            safeCreateIcons();
+        }
+
+        function goToPaymentStep() {
+            if (getHydratedCartItems().length === 0) return;
+            document.getElementById('drawer-title').textContent = 'Finalizar Pedido';
+            document.getElementById('cart-step-items').classList.add('hidden');
+            document.getElementById('cart-footer').classList.add('hidden');
+            document.getElementById('cart-step-payment').classList.remove('hidden');
+
+            lastCheckoutTotal = null;
+            selectDeliveryOption(false);
+            const addrInput = document.getElementById('delivery-address');
+            if (addrInput) addrInput.value = '';
+            updateCheckoutTotalsDisplay();
+            renderBankInfoBox();
+            selectPaymentMethod('cash');
+        }
+
+        function selectPaymentMethod(method) {
+            selectedPayment = method;
+            const cashBtn = document.getElementById('pay-cash-btn');
+            const transferBtn = document.getElementById('pay-transfer-btn');
+            const cashBox = document.getElementById('cash-details');
+            const transferBox = document.getElementById('transfer-details');
+
+            if (method === 'cash') {
+                stopTransferTimer();
+                cashBtn.className = 'p-3.5 rounded-2xl border-2 border-[#0F4D46] bg-[#0F4D46]/10 text-[#0F4D46] flex flex-col items-center gap-1.5 transition';
+                transferBtn.className = 'p-3.5 rounded-2xl border border-[#B7C9B5] bg-white text-[#54372E] flex flex-col items-center gap-1.5 transition';
+                cashBox.classList.remove('hidden');
+                transferBox.classList.add('hidden');
+            } else {
+                transferBtn.className = 'p-3.5 rounded-2xl border-2 border-[#0F4D46] bg-[#0F4D46]/10 text-[#0F4D46] flex flex-col items-center gap-1.5 transition';
+                cashBtn.className = 'p-3.5 rounded-2xl border border-[#B7C9B5] bg-white text-[#54372E] flex flex-col items-center gap-1.5 transition';
+                transferBox.classList.remove('hidden');
+                cashBox.classList.add('hidden');
+                if (!transferDeadlineTimestamp) {
+                    startTransferTimer(true);
+                } else {
+                    startTransferTimer(false);
+                }
+            }
+            updateConfirmOrderButtonState();
+        }
+
+        function updateConfirmOrderButtonState() {
+            const confirmBtn = document.getElementById('confirm-order-btn');
+            if (!confirmBtn) return;
+
+            if (selectedPayment === 'cash') {
+                confirmBtn.classList.remove('hidden');
+            } else {
+                const receiptData = document.getElementById('transfer-receipt-data')?.value;
+                const isVerified = Boolean(receiptVerificationResult && receiptVerificationResult.isValid);
+                const canConfirm = Boolean(receiptData && (isVerified || manualReceiptOverride) && !isTransferExpired);
+                if (canConfirm) {
+                    confirmBtn.classList.remove('hidden');
+                } else {
+                    confirmBtn.classList.add('hidden');
+                }
+            }
+        }
+
+        function toggleManualReceiptOverride(checked) {
+            manualReceiptOverride = checked;
+            updateConfirmOrderButtonState();
+        }
+
+        // ==========================================
+        // TEMPORIZADOR BASADO EN RELOJ REAL (20 MIN)
+        // ==========================================
+        function formatCountdownTime(totalSecs) {
+            const safeSecs = Math.max(0, totalSecs);
+            const mins = Math.floor(safeSecs / 60);
+            const secs = safeSecs % 60;
+            return `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+        }
+
+        function updateTransferTimerUI() {
+            const countdownEl = document.getElementById('transfer-timer-countdown');
+            const timerBox = document.getElementById('transfer-timer-box');
+            const expiredBox = document.getElementById('transfer-expired-box');
+            const activeContent = document.getElementById('transfer-active-content');
+
+            if (transferDeadlineTimestamp) {
+                transferSecondsRemaining = Math.max(0, Math.ceil((transferDeadlineTimestamp - Date.now()) / 1000));
+            }
+
+            if (countdownEl) {
+                countdownEl.textContent = formatCountdownTime(transferSecondsRemaining);
+            }
+
+            if (transferSecondsRemaining <= 0) {
+                isTransferExpired = true;
+                stopTransferTimer();
+                if (timerBox) {
+                    timerBox.className = 'p-3 rounded-xl bg-[#E98573]/20 border border-[#E98573] flex items-center justify-between gap-2 transition-colors';
+                }
+                if (countdownEl) {
+                    countdownEl.className = 'font-mono text-base font-extrabold text-[#E98573] bg-white px-2.5 py-1 rounded-lg border border-[#E98573] shrink-0';
+                }
+                if (expiredBox) expiredBox.classList.remove('hidden');
+                if (activeContent) activeContent.classList.add('hidden');
+                updateConfirmOrderButtonState();
+            } else {
+                isTransferExpired = false;
+                if (expiredBox) expiredBox.classList.add('hidden');
+                if (activeContent) activeContent.classList.remove('hidden');
+
+                if (transferSecondsRemaining <= 180) {
+                    if (timerBox) {
+                        timerBox.className = 'p-3 rounded-xl bg-[#E98573]/15 border border-[#E98573] flex items-center justify-between gap-2 transition-colors';
+                    }
+                    if (countdownEl) {
+                        countdownEl.className = 'font-mono text-base font-extrabold text-[#E98573] bg-white px-2.5 py-1 rounded-lg border border-[#E98573] shrink-0 animate-pulse';
+                    }
+                } else {
+                    if (timerBox) {
+                        timerBox.className = 'p-3 rounded-xl bg-[#0F4D46]/10 border border-[#0F4D46]/30 flex items-center justify-between gap-2 transition-colors';
+                    }
+                    if (countdownEl) {
+                        countdownEl.className = 'font-mono text-base font-extrabold text-[#0F4D46] bg-white px-2.5 py-1 rounded-lg border border-[#B7C9B5] shrink-0';
+                    }
+                }
+            }
+        }
+
+        function startTransferTimer(forceReset = false) {
+            stopTransferTimer();
+            if (forceReset || !transferDeadlineTimestamp || Date.now() >= transferDeadlineTimestamp) {
+                transferDeadlineTimestamp = Date.now() + (TRANSFER_TIME_LIMIT_SECONDS * 1000);
+            }
+            isTransferExpired = false;
+            updateTransferTimerUI();
+
+            transferTimerInterval = setInterval(() => {
+                updateTransferTimerUI();
+                if (transferSecondsRemaining <= 0) {
+                    showToast('⏰ Se agotó el tiempo máximo de 20 minutos para transferir');
+                }
+            }, 1000);
+        }
+
+        function stopTransferTimer() {
+            if (transferTimerInterval) {
+                clearInterval(transferTimerInterval);
+                transferTimerInterval = null;
+            }
+        }
+
+        function restartTransferTimer() {
+            startTransferTimer(true);
+            const existingReceipt = document.getElementById('transfer-receipt-data')?.value;
+            if (existingReceipt && !manualReceiptOverride) {
+                verifyTransferReceiptWithAI(existingReceipt, getFinalOrderTotal());
+            } else {
+                updateConfirmOrderButtonState();
+            }
+            showToast('Tiempo reiniciado: tienes 20 minutos para transferir');
+        }
+
+        // Cargar Tesseract bajo demanda solo cuando el usuario sube un comprobante
+        function ensureTesseractLoaded() {
+            return new Promise((resolve, reject) => {
+                if (typeof Tesseract !== 'undefined') {
+                    resolve();
+                    return;
+                }
+                const existingScript = document.getElementById('tesseract-lazy-script');
+                if (existingScript) {
+                    existingScript.remove();
+                }
+                const script = document.createElement('script');
+                script.id = 'tesseract-lazy-script';
+                script.src = 'https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js';
+                script.onload = () => resolve();
+                script.onerror = () => {
+                    script.remove();
+                    reject(new Error('No se pudo cargar OCR'));
+                };
+                document.head.appendChild(script);
+            });
+        }
+
+        // Verificar comprobante leyendo el texto real de la imagen (con timeout y liberación segura)
+        async function analyzeReceiptLocallyOCR(base64DataUrl, expectedTotal) {
+            try {
+                await Promise.race([
+                    ensureTesseractLoaded(),
+                    new Promise((_, reject) => setTimeout(() => reject(new Error('Tiempo de carga agotado')), 12000))
+                ]);
+            } catch (e) {
+                return {
+                    isValid: false,
+                    isReceipt: false,
+                    amount: 0,
+                    date: 'No visible',
+                    time: 'No visible',
+                    bankOrApp: 'Desconocido',
+                    reason: 'No se pudo cargar el lector automático (sin conexión o red lenta). Marca la casilla de revisión manual abajo.'
+                };
+            }
+
+            const imageHash = await sha256Text(base64DataUrl.slice(0, 5000) + base64DataUrl.length);
+            if (usedReceiptHashes.includes(imageHash)) {
+                return {
+                    isValid: false,
+                    isReceipt: true,
+                    imageHash,
+                    amount: 0,
+                    date: 'Duplicado',
+                    time: 'Duplicado',
+                    bankOrApp: 'Comprobante ya utilizado',
+                    reason: 'Este comprobante ya fue utilizado en un pedido anterior. Sube una transferencia nueva.'
+                };
+            }
+
+            let worker = null;
+            let rawText = '';
+            let timedOut = false;
+            let timeoutId = null;
+
+            try {
+                const timeoutPromise = new Promise((_, reject) => {
+                    timeoutId = setTimeout(() => {
+                        timedOut = true;
+                        if (worker) {
+                            try { worker.terminate(); } catch (e) {}
+                        }
+                        reject(new Error('OCR_TIMEOUT'));
+                    }, 25000);
+                });
+
+                worker = await Promise.race([Tesseract.createWorker('spa'), timeoutPromise]);
+                if (timedOut) {
+                    try { await worker.terminate(); } catch (e) {}
+                    worker = null;
+                    throw new Error('OCR_TIMEOUT');
+                }
+                const result = await Promise.race([worker.recognize(base64DataUrl), timeoutPromise]);
+                rawText = (result && result.data && result.data.text) ? result.data.text : '';
+            } catch (err) {
+                return {
+                    isValid: false,
+                    isReceipt: false,
+                    imageHash,
+                    amount: 0,
+                    date: 'No visible',
+                    time: 'No visible',
+                    bankOrApp: 'Desconocido',
+                    reason: 'La lectura automática tardó demasiado. Activa la revisión manual abajo para enviar tu pedido.'
+                };
+            } finally {
+                if (timeoutId) clearTimeout(timeoutId);
+                if (worker) {
+                    try { await worker.terminate(); } catch (e) {}
+                }
+            }
+
+            const normalized = rawText
+                .toLowerCase()
+                .normalize('NFD')
+                .replace(/[\u0300-\u036f]/g, '');
+
+            const receiptKeywords = [
+                'transferencia', 'comprobante', 'monto', 'destinatario',
+                'cuenta', 'rut', 'banco', 'operacion', 'transaccion',
+                'exitosa', 'realizada', 'pagado', 'pago', 'origen',
+                'bancoestado', 'santander', 'bci', 'falabella', 'chile',
+                'scotiabank', 'itau', 'mercado pago', 'mach', 'tenpo', 'cuenta rut'
+            ];
+
+            const matchedKeywords = receiptKeywords.filter(kw => normalized.includes(kw));
+            const isReceipt = matchedKeywords.length >= 2 && normalized.length >= 25;
+
+            const cleanTargetAccount = (bankSettings.accountNumber || '').replace(/\D/g, '');
+            const cleanTargetRut = (bankSettings.rut || '').replace(/[^\dkK]/g, '').toLowerCase();
+            const normalizedDigits = normalized.replace(/[^\dk]/g, '');
+
+            const matchesRecipient = Boolean(
+                (cleanTargetAccount.length >= 5 && normalizedDigits.includes(cleanTargetAccount)) ||
+                (cleanTargetRut.length >= 6 && normalizedDigits.includes(cleanTargetRut))
+            );
+
+            const amountMatches = rawText.match(/(?:\$\s*)?\d{1,3}(?:[.,]\d{3})+|\$\s*\d{3,7}/g) || [];
+            const parsedAmounts = amountMatches
+                .map(str => parseInt(str.replace(/[^\d]/g, ''), 10))
+                .filter(num => !isNaN(num) && num >= 500 && num <= 2000000);
+
+            const exactMatch = parsedAmounts.includes(expectedTotal);
+            const detectedAmount = exactMatch ? expectedTotal : (parsedAmounts[0] || 0);
+
+            const monthsMap = {
+                enero: 1, ene: 1, febrero: 2, feb: 2, marzo: 3, mar: 3,
+                abril: 4, abr: 4, mayo: 5, may: 5, junio: 6, jun: 6,
+                julio: 7, jul: 7, agosto: 8, ago: 8, septiembre: 9, sep: 9, sept: 9,
+                octubre: 10, oct: 10, noviembre: 11, nov: 11, diciembre: 12, dic: 12
+            };
+
+            let parsedDay = null;
+            let parsedMonth = null;
+            let parsedYear = null;
+            let detectedDate = 'No visible';
+
+            const numDateMatch = rawText.match(/\b(\d{1,2})[\/\-\.](\d{1,2})(?:[\/\-\.](\d{2,4}))?\b/);
+            const textDateMatch = normalized.match(/\b(\d{1,2})\s*(?:de\s+)?(enero|ene|febrero|feb|marzo|mar|abril|abr|mayo|may|junio|jun|julio|jul|agosto|ago|septiembre|sept|sep|octubre|oct|noviembre|nov|diciembre|dic)(?:\s*(?:de\s+|del\s+)?(\d{2,4}))?\b/);
+
+            if (numDateMatch) {
+                parsedDay = parseInt(numDateMatch[1], 10);
+                parsedMonth = parseInt(numDateMatch[2], 10);
+                if (numDateMatch[3]) {
+                    const y = parseInt(numDateMatch[3], 10);
+                    parsedYear = y < 100 ? 2000 + y : y;
+                }
+                detectedDate = numDateMatch[0];
+            } else if (textDateMatch) {
+                parsedDay = parseInt(textDateMatch[1], 10);
+                parsedMonth = monthsMap[textDateMatch[2]] || null;
+                if (textDateMatch[3]) {
+                    const y = parseInt(textDateMatch[3], 10);
+                    parsedYear = y < 100 ? 2000 + y : y;
+                }
+                detectedDate = textDateMatch[0];
+            }
+
+            const timeMatch = rawText.match(/\b([01]?\d|2[0-3]):([0-5]\d)(?::([0-5]\d))?\s*(am|pm|a\.m\.|p\.m\.)?/i);
+            const detectedTime = timeMatch ? timeMatch[0].trim() : 'No visible';
+            let parsedHour = timeMatch ? parseInt(timeMatch[1], 10) : null;
+            const parsedMinute = timeMatch ? parseInt(timeMatch[2], 10) : null;
+            const ampm = timeMatch && timeMatch[4] ? timeMatch[4].toLowerCase().replace(/\./g, '') : '';
+            if (parsedHour !== null && ampm) {
+                if (ampm === 'pm' && parsedHour < 12) parsedHour += 12;
+                if (ampm === 'am' && parsedHour === 12) parsedHour = 0;
+            }
+
+            const now = new Date();
+            const currentDay = now.getDate();
+            const currentMonth = now.getMonth() + 1;
+            const currentYear = now.getFullYear();
+
+            let isValidDateTime = false;
+            let dateTimeFailReason = '';
+
+            if (parsedDay === null || parsedMonth === null) {
+                dateTimeFailReason = 'No se pudo leer la fecha en el comprobante.';
+            } else if (parsedHour === null || parsedMinute === null) {
+                dateTimeFailReason = 'No se pudo leer la hora en el comprobante.';
+            } else {
+                const candidateYear = parsedYear !== null ? parsedYear : currentYear;
+                const receiptDateObj = new Date(candidateYear, parsedMonth - 1, parsedDay, parsedHour, parsedMinute, 0);
+                const diffMinutes = (now.getTime() - receiptDateObj.getTime()) / 60000;
+
+                if (diffMinutes >= -3 && diffMinutes <= 25) {
+                    isValidDateTime = true;
+                } else {
+                    const todayFormatted = `${String(currentDay).padStart(2, '0')}/${String(currentMonth).padStart(2, '0')}/${currentYear}`;
+                    const nowTimeFormatted = `${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
+                    dateTimeFailReason = `La fecha/hora leída (${detectedDate} ${detectedTime}) no corresponde al momento actual (${todayFormatted} ${nowTimeFormatted}).`;
+                }
+            }
+
+            let detectedBank = 'Banco / Billetera';
+            if (normalized.includes('bancoestado') || normalized.includes('cuenta rut')) detectedBank = 'BancoEstado';
+            else if (normalized.includes('santander')) detectedBank = 'Banco Santander';
+            else if (normalized.includes('bci')) detectedBank = 'Banco BCI';
+            else if (normalized.includes('falabella')) detectedBank = 'Banco Falabella';
+            else if (normalized.includes('banco de chile') || normalized.includes('banco chile')) detectedBank = 'Banco de Chile';
+            else if (normalized.includes('mercado pago')) detectedBank = 'Mercado Pago';
+            else if (normalized.includes('mach')) detectedBank = 'MACH';
+            else if (normalized.includes('tenpo')) detectedBank = 'Tenpo';
+
+            if (!isReceipt) {
+                return {
+                    isValid: false,
+                    isReceipt: false,
+                    imageHash,
+                    amount: 0,
+                    date: detectedDate,
+                    time: detectedTime,
+                    bankOrApp: detectedBank,
+                    reason: 'No se detectaron datos de transferencia bancaria en la imagen subida.'
+                };
+            }
+
+            if (!matchesRecipient) {
+                return {
+                    isValid: false,
+                    isReceipt: true,
+                    imageHash,
+                    amount: detectedAmount,
+                    date: detectedDate,
+                    time: detectedTime,
+                    bankOrApp: detectedBank,
+                    reason: `No se detectó el N° de cuenta (${bankSettings.accountNumber}) o RUT (${bankSettings.rut}) de la tienda.`
+                };
+            }
+
+            if (!exactMatch) {
+                return {
+                    isValid: false,
+                    isReceipt: true,
+                    imageHash,
+                    amount: detectedAmount,
+                    date: detectedDate,
+                    time: detectedTime,
+                    bankOrApp: detectedBank,
+                    reason: `El monto leído (${detectedAmount > 0 ? formatPrice(detectedAmount) : 'no legible'}) no coincide con el total del pedido (${formatPrice(expectedTotal)}).`
+                };
+            }
+
+            if (!isValidDateTime) {
+                return {
+                    isValid: false,
+                    isReceipt: true,
+                    imageHash,
+                    amount: detectedAmount,
+                    date: detectedDate,
+                    time: detectedTime,
+                    bankOrApp: detectedBank,
+                    reason: dateTimeFailReason
+                };
+            }
+
+            return {
+                isValid: true,
+                isReceipt: true,
+                imageHash,
+                amount: detectedAmount,
+                date: detectedDate,
+                time: detectedTime,
+                bankOrApp: detectedBank,
+                reason: 'Lectura automática OK (monto, fecha, hora y cuenta destino coinciden).'
+            };
+        }
+
+        async function verifyTransferReceiptWithAI(base64DataUrl, expectedTotal) {
+            const token = ++currentVerificationToken;
+            const badge = document.getElementById('receipt-verify-badge');
+            const box = document.getElementById('receipt-verification-box');
+            const manualBox = document.getElementById('manual-receipt-override-box');
+            const manualCheckbox = document.getElementById('manual-receipt-override');
+
+            receiptVerificationResult = null;
+            receiptVerifiedForTotal = null;
+            manualReceiptOverride = false;
+            if (manualCheckbox) manualCheckbox.checked = false;
+            if (manualBox) manualBox.classList.add('hidden');
+            updateConfirmOrderButtonState();
+
+            if (badge) {
+                badge.textContent = 'Leyendo comprobante...';
+                badge.className = 'absolute bottom-1.5 right-1.5 bg-[#D6A653] text-white text-[10px] font-bold px-2.5 py-0.5 rounded-full animate-pulse';
+            }
+            if (box) {
+                box.className = 'p-3 rounded-xl border border-[#B7C9B5] bg-[#FFF8EF] text-xs text-[#54372E]';
+                box.innerHTML = `<p class="font-medium">Analizando imagen, monto (${formatPrice(expectedTotal)}), fecha y hora...</p>`;
+            }
+
+            try {
+                const parsed = await analyzeReceiptLocallyOCR(base64DataUrl, expectedTotal);
+                if (token !== currentVerificationToken) return;
+
+                receiptVerificationResult = parsed;
+                receiptVerifiedForTotal = expectedTotal;
+
+                if (parsed.isValid) {
+                    if (badge) {
+                        badge.textContent = '✓ Lectura OK (revisar en banco)';
+                        badge.className = 'absolute bottom-1.5 right-1.5 bg-[#0F4D46] text-[#FFF8EF] text-[10px] font-bold px-2.5 py-0.5 rounded-full';
+                    }
+                    if (box) {
+                        box.className = 'p-3 rounded-xl border border-[#0F4D46]/40 bg-[#B7C9B5]/25 text-xs text-[#0F4D46] space-y-1';
+                        box.innerHTML = `
+                            <p class="font-bold">✓ Lectura automática OK (${escapeHTML(parsed.bankOrApp)})</p>
+                            <p class="text-[11px]">Monto: <strong>${formatPrice(parsed.amount)}</strong> • Fecha: <strong>${escapeHTML(parsed.date)}</strong> • Hora: <strong>${escapeHTML(parsed.time)}</strong></p>
+                            <p class="text-[10px] text-[#54372E]/80">Pendiente confirmación de abono en cuenta por la dueña.</p>
+                        `;
+                    }
+                    updateConfirmOrderButtonState();
+                    showToast('Lectura automática OK — listo para confirmar');
+                } else {
+                    if (badge) {
+                        badge.textContent = '⚠ Revisión requerida';
+                        badge.className = 'absolute bottom-1.5 right-1.5 bg-[#E98573] text-white text-[10px] font-bold px-2.5 py-0.5 rounded-full';
+                    }
+                    if (box) {
+                        box.className = 'p-3 rounded-xl border border-[#E98573] bg-[#E98573]/15 text-xs text-[#54372E] space-y-1';
+                        box.innerHTML = `
+                            <p class="font-bold">No se pudo validar automáticamente</p>
+                            <p class="text-[11px]">${escapeHTML(parsed.reason)}</p>
+                            <p class="text-[11px] text-[#54372E]/80">Detectado → Monto: <strong>${parsed.amount > 0 ? formatPrice(parsed.amount) : 'No legible'}</strong> • Fecha: <strong>${escapeHTML(parsed.date)}</strong> • Hora: <strong>${escapeHTML(parsed.time)}</strong></p>
+                        `;
+                    }
+                    if (manualBox && parsed.date !== 'Duplicado') {
+                        manualBox.classList.remove('hidden');
+                    }
+                    updateConfirmOrderButtonState();
+                    showToast('Revisa el detalle del comprobante');
+                }
+            } catch (err) {
+                if (token !== currentVerificationToken) return;
+                if (badge) {
+                    badge.textContent = '⚠ Error de lectura';
+                    badge.className = 'absolute bottom-1.5 right-1.5 bg-[#E98573] text-white text-[10px] font-bold px-2.5 py-0.5 rounded-full';
+                }
+                if (box) {
+                    box.className = 'p-3 rounded-xl border border-[#E98573] bg-[#E98573]/15 text-xs text-[#54372E]';
+                    box.innerHTML = `<p class="font-bold">No se pudo analizar la imagen automáticamente.</p><p class="text-[11px]">Marca la casilla de revisión manual abajo para continuar.</p>`;
+                }
+                if (manualBox) manualBox.classList.remove('hidden');
+                updateConfirmOrderButtonState();
+            }
+        }
+
+        function renderBankInfoBox() {
+            const box = document.getElementById('bank-info-box');
+            if (!box) return;
+            box.innerHTML = `
+                <p><strong>Titular:</strong> ${escapeHTML(bankSettings.holder)}</p>
+                <p><strong>RUT:</strong> ${escapeHTML(bankSettings.rut)}</p>
+                <p><strong>Banco:</strong> ${escapeHTML(bankSettings.bank)}</p>
+                <p><strong>Tipo:</strong> ${escapeHTML(bankSettings.accountType)}</p>
+                <p><strong>N° Cuenta:</strong> ${escapeHTML(bankSettings.accountNumber)}</p>
+                ${bankSettings.email ? `<p><strong>Correo:</strong> ${escapeHTML(bankSettings.email)}</p>` : ''}
+            `;
+        }
+
+        function copyBankDetails() {
+            const textToCopy = [
+                bankSettings.holder,
+                bankSettings.rut,
+                bankSettings.bank,
+                bankSettings.accountType,
+                bankSettings.accountNumber,
+                bankSettings.email
+            ].filter(Boolean).join('\n');
+
+            const tempArea = document.createElement('textarea');
+            tempArea.value = textToCopy;
+            document.body.appendChild(tempArea);
+            tempArea.select();
+            try {
+                document.execCommand('copy');
+                showToast('Datos de transferencia copiados');
+            } catch (e) {
+                showToast('No se pudieron copiar los datos');
+            }
+            document.body.removeChild(tempArea);
+        }
+
+        function clearReceiptUpload() {
+            currentVerificationToken++;
+            receiptVerificationResult = null;
+            receiptVerifiedForTotal = null;
+            manualReceiptOverride = false;
+            const fileInput = document.getElementById('transfer-receipt-file');
+            const dataInput = document.getElementById('transfer-receipt-data');
+            const previewBox = document.getElementById('receipt-preview-box');
+            const btnText = document.getElementById('receipt-btn-text');
+            const manualBox = document.getElementById('manual-receipt-override-box');
+            const manualCheckbox = document.getElementById('manual-receipt-override');
+
+            if (fileInput) fileInput.value = '';
+            if (dataInput) dataInput.value = '';
+            if (previewBox) previewBox.classList.add('hidden');
+            if (btnText) btnText.textContent = 'Subir Comprobante de Transferencia';
+            if (manualBox) manualBox.classList.add('hidden');
+            if (manualCheckbox) manualCheckbox.checked = false;
+            updateConfirmOrderButtonState();
+        }
+
+        function handleReceiptUpload(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+            compressImageFile(file, 1400, 0.88, (dataUrl) => {
+                document.getElementById('transfer-receipt-data').value = dataUrl;
+                document.getElementById('receipt-preview-img').src = dataUrl;
+                document.getElementById('receipt-preview-box').classList.remove('hidden');
+                document.getElementById('receipt-btn-text').textContent = 'Comprobante Adjunto ✓';
+                verifyTransferReceiptWithAI(dataUrl, getFinalOrderTotal());
+            });
+        }
+
+        function renderPendingOrderStep() {
+            if (!pendingWhatsAppOrder) return;
+            const p = pendingWhatsAppOrder;
+            document.getElementById('drawer-title').textContent = 'Enviar Pedido';
+            document.getElementById('cart-step-items').classList.add('hidden');
+            document.getElementById('cart-footer').classList.add('hidden');
+            document.getElementById('cart-step-payment').classList.add('hidden');
+            document.getElementById('cart-step-success').classList.remove('hidden');
+
+            const waBtn = document.getElementById('send-whatsapp-order-btn');
+            if (waBtn) waBtn.href = p.waUrl;
+            const finishBtn = document.getElementById('finish-cart-btn');
+            if (finishBtn) {
+                finishBtn.textContent = p.whatsappClicked ? 'Listo, volver a la tienda' : 'Cerrar sin enviar por WhatsApp';
+            }
+
+            document.getElementById('order-summary-msg').textContent = `¡Gracias ${p.customer}! Toca el botón verde de abajo para abrir WhatsApp con tu pedido listo y enviárselo a la tienda${p.isTransfer ? ' (recuerda adjuntar la captura de tu transferencia en el chat)' : ''}. ${p.webhookStatusNote || ''}`;
+
+            const itemsSummary = p.items.map(i => `<div class="flex justify-between"><span>${i.qty}x ${escapeHTML(i.name)}</span><span class="font-semibold">${formatPrice(i.price * i.qty)}</span></div>`).join('');
+
+            document.getElementById('order-receipt-box').innerHTML = `
+                <p class="font-bold text-[#0F4D46] border-b border-[#B7C9B5]/50 pb-1.5 mb-2">Detalle de tu compra:</p>
+                ${itemsSummary}
+                ${p.delivery.enabled ? `<div class="flex justify-between text-[#0F4D46] pt-1"><span>Delivery (${escapeHTML(p.delivery.sector)})</span><span class="font-semibold">${formatPrice(p.delivery.fee)}</span></div>` : ''}
+                <div class="border-t border-[#B7C9B5]/50 pt-1.5 mt-2 flex justify-between font-bold text-sm text-[#0F4D46]">
+                    <span>${p.isTransfer ? 'Total Transferido:' : 'Total a Pagar:'}</span>
+                    <span>${formatPrice(p.total)}</span>
+                </div>
+                <p class="pt-1 text-[#54372E]/80"><strong>Teléfono de contacto:</strong> ${escapeHTML(p.phone)}</p>
+                <p class="text-[#54372E]/80"><strong>Entrega:</strong> ${p.delivery.enabled ? `Delivery a ${escapeHTML(p.delivery.sector)} (${formatPrice(p.delivery.fee)}) — ${escapeHTML(p.delivery.address)}` : 'Sin Delivery (Retiro)'}</p>
+                <p class="text-[#54372E]/80"><strong>Método de pago:</strong> ${p.isTransfer ? 'Transferencia Bancaria' : 'Efectivo'}</p>
+                ${!p.isTransfer && p.cashNote ? `<p class="text-[#54372E]/80"><strong>Nota:</strong> ${escapeHTML(p.cashNote)}</p>` : ''}
+                ${p.isTransfer ? `
+                    <div class="pt-2 space-y-1.5">
+                        <span class="text-[11px] font-semibold text-[#0F4D46] block">${p.manualReview ? 'Comprobante adjunto (revisión manual):' : 'Comprobante adjunto (lectura automática OK):'}</span>
+                        ${!p.manualReview && p.receiptMeta ? `<p class="text-[11px] text-[#54372E]/80">Monto: <strong>${formatPrice(p.receiptMeta.amount)}</strong> • Fecha: <strong>${escapeHTML(p.receiptMeta.date)}</strong> • Hora: <strong>${escapeHTML(p.receiptMeta.time)}</strong></p>` : ''}
+                        ${p.receiptImage ? `<img src="${p.receiptImage}" alt="Comprobante" class="h-24 rounded-lg border border-[#B7C9B5] object-contain">` : ''}
+                    </div>
+                ` : ''}
+            `;
+            safeCreateIcons();
+        }
+
+        function markPendingOrderSent() {
+            if (!pendingWhatsAppOrder) return;
+            pendingWhatsAppOrder.whatsappClicked = true;
+            if (pendingWhatsAppOrder.receiptHash && !usedReceiptHashes.includes(pendingWhatsAppOrder.receiptHash)) {
+                usedReceiptHashes.push(pendingWhatsAppOrder.receiptHash);
+                if (usedReceiptHashes.length > 50) usedReceiptHashes.shift();
+            }
+            const finishBtn = document.getElementById('finish-cart-btn');
+            if (finishBtn) finishBtn.textContent = 'Listo, volver a la tienda';
+            saveClientState();
+        }
+
+        async function confirmOrder() {
+            if (isSubmittingOrder) return;
+
+            const nameInput = document.getElementById('customer-name');
+            const phoneInput = document.getElementById('customer-phone');
+            const addrInput = document.getElementById('delivery-address');
+            const sectorBox = document.getElementById('delivery-sector-box');
+            const confirmBtn = document.getElementById('confirm-order-btn');
+
+            const customerName = nameInput.value.trim();
+            const customerPhone = phoneInput.value.trim();
+            const isCash = selectedPayment === 'cash';
+            const cashNote = document.getElementById('cash-change-note').value.trim();
+            const deliveryAddress = addrInput ? addrInput.value.trim() : '';
+            const receiptImage = document.getElementById('transfer-receipt-data').value;
+
+            if (!customerName) {
+                nameInput.classList.add('border-[#E98573]', 'ring-2', 'ring-[#E98573]/40');
+                showToast('Por favor escribe tu nombre para el pedido');
+                nameInput.focus();
+                return;
+            }
+
+            if (!customerPhone || customerPhone.replace(/\D/g, '').length < 8) {
+                phoneInput.classList.add('border-[#E98573]', 'ring-2', 'ring-[#E98573]/40');
+                showToast('Por favor ingresa un número de teléfono válido');
+                phoneInput.focus();
+                return;
+            }
+
+            if (wantsDelivery && !selectedDeliverySector) {
+                if (sectorBox) sectorBox.classList.add('border-[#E98573]', 'ring-2', 'ring-[#E98573]/30');
+                showToast('Por favor selecciona un sector para el delivery');
+                return;
+            }
+
+            if (wantsDelivery && !deliveryAddress) {
+                if (addrInput) addrInput.classList.add('border-[#E98573]', 'ring-2', 'ring-[#E98573]/40');
+                showToast('Por favor escribe tu dirección para el delivery');
+                if (addrInput) addrInput.focus();
+                return;
+            }
+
+            const deliveryFee = wantsDelivery ? selectedDeliveryFee : 0;
+            const total = getFinalOrderTotal();
+            const hydratedItems = getHydratedCartItems();
+            if (hydratedItems.length === 0) return;
+
+            const hasValidTransfer = Boolean(receiptImage && (manualReceiptOverride || (receiptVerificationResult && receiptVerificationResult.isValid)));
+
+            if (!isCash && (isTransferExpired || !hasValidTransfer)) {
+                showToast('Debes subir un comprobante válido dentro del tiempo límite');
+                return;
+            }
+
+            isSubmittingOrder = true;
+            if (confirmBtn) {
+                confirmBtn.disabled = true;
+                confirmBtn.classList.add('opacity-70', 'cursor-not-allowed');
+                confirmBtn.innerHTML = `<span>Procesando pedido...</span>`;
+            }
+
+            try {
+                stopTransferTimer();
+
+                const orderPayload = {
+                    id: 'ord_' + Date.now(),
+                    storeName: bankSettings.storeName,
+                    customer: customerName,
+                    phone: customerPhone,
+                    delivery: wantsDelivery ? {
+                        enabled: true,
+                        sector: selectedDeliverySector,
+                        fee: deliveryFee,
+                        address: deliveryAddress
+                    } : { enabled: false },
+                    method: isCash ? 'Efectivo' : 'Transferencia',
+                    isTransfer: !isCash,
+                    manualReview: !isCash && manualReceiptOverride,
+                    receiptImage: !isCash ? receiptImage : '',
+                    receiptMeta: !isCash && receiptVerificationResult ? {
+                        amount: receiptVerificationResult.amount,
+                        date: receiptVerificationResult.date,
+                        time: receiptVerificationResult.time,
+                        bankOrApp: receiptVerificationResult.bankOrApp
+                    } : null,
+                    cashNote: isCash ? cashNote : '',
+                    total: total,
+                    createdAt: new Date().toISOString(),
+                    items: hydratedItems.map(i => ({ name: i.name, qty: i.qty, price: i.price }))
+                };
+
+                let webhookStatusNote = '';
+                if (bankSettings.webhookUrl) {
+                    const controller = new AbortController();
+                    const fetchTimeout = setTimeout(() => controller.abort(), 8000);
+                    try {
+                        await fetch(bankSettings.webhookUrl, {
+                            method: 'POST',
+                            mode: 'no-cors',
+                            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+                            body: JSON.stringify(orderPayload),
+                            signal: controller.signal
+                        });
+                        webhookStatusNote = '✓ Enviado al sistema externo.';
+                    } catch (err) {
+                        webhookStatusNote = '⚠ Sin respuesta del sistema externo; asegúrate de enviarlo por WhatsApp abajo.';
+                    } finally {
+                        clearTimeout(fetchTimeout);
+                    }
+                }
+
+                const itemsLines = hydratedItems.map(i => `• ${i.qty}x ${i.name} (${formatPrice(i.price * i.qty)})`).join('\n');
+                const deliveryLine = wantsDelivery
+                    ? `🚚 *Entrega:* Delivery a ${selectedDeliverySector} (+${formatPrice(deliveryFee)})\n📍 *Dirección:* ${deliveryAddress}`
+                    : `🏪 *Entrega:* Retiro en tienda ($0)`;
+                const paymentLine = isCash
+                    ? `💵 *Pago:* Efectivo${cashNote ? ` (${cashNote})` : ''}`
+                    : (manualReceiptOverride
+                        ? `🏦 *Pago:* Transferencia (Pendiente revisión manual del comprobante)`
+                        : `🏦 *Pago:* Transferencia (Lectura OK: ${receiptVerificationResult.bankOrApp} - ${receiptVerificationResult.date} ${receiptVerificationResult.time} • Confirmar en banco)`);
+
+                const waMessage = [
+                    `🧁 *NUEVO PEDIDO — ${bankSettings.storeName.toUpperCase()}*`,
+                    ``,
+                    `👤 *Cliente:* ${customerName}`,
+                    `📞 *Teléfono:* ${customerPhone}`,
+                    deliveryLine,
+                    paymentLine,
+                    ``,
+                    `*Detalle del pedido:*`,
+                    itemsLines,
+                    ``,
+                    `💰 *TOTAL A PAGAR: ${formatPrice(total)}*`,
+                    !isCash ? `\n📎 _(Adjunto mi captura de comprobante de transferencia en este chat)_` : ''
+                ].filter(Boolean).join('\n');
+
+                const cleanWaPhone = (bankSettings.whatsappNumber || '').replace(/\D/g, '');
+                const waUrl = cleanWaPhone
+                    ? `https://wa.me/${cleanWaPhone}?text=${encodeURIComponent(waMessage)}`
+                    : `https://wa.me/?text=${encodeURIComponent(waMessage)}`;
+
+                pendingWhatsAppOrder = {
+                    ...orderPayload,
+                    waUrl,
+                    webhookStatusNote,
+                    whatsappClicked: false,
+                    receiptHash: (!isCash && receiptVerificationResult) ? receiptVerificationResult.imageHash : null
+                };
+
+                cart = [];
+                wantsDelivery = false;
+                selectedDeliverySector = '';
+                selectedDeliveryFee = 0;
+                transferDeadlineTimestamp = null;
+                updateCartBadge();
+                saveClientState();
+
+                document.getElementById('customer-name').value = '';
+                document.getElementById('customer-phone').value = '';
+                document.getElementById('cash-change-note').value = '';
+                if (addrInput) addrInput.value = '';
+                clearReceiptUpload();
+
+                renderPendingOrderStep();
+            } finally {
+                isSubmittingOrder = false;
+                if (confirmBtn) {
+                    confirmBtn.disabled = false;
+                    confirmBtn.classList.remove('opacity-70', 'cursor-not-allowed');
+                    confirmBtn.innerHTML = `<i data-lucide="check-circle-2" class="w-4 h-4"></i><span>Confirmar Pedido</span>`;
+                    safeCreateIcons();
+                }
+            }
+        }
+
+        function finishAndResetCart() {
+            if (pendingWhatsAppOrder && !pendingWhatsAppOrder.whatsappClicked && !confirmDiscardPending) {
+                confirmDiscardPending = true;
+                showToast('Aún no tocaste WhatsApp. Toca de nuevo si deseas descartar el pedido');
+                setTimeout(() => { confirmDiscardPending = false; }, 4500);
+                return;
+            }
+            confirmDiscardPending = false;
+            pendingWhatsAppOrder = null;
+            saveClientState();
+            toggleCart(false);
+        }
+
+        // ==========================================
+        // SEGURIDAD Y PANEL DE LA DUEÑA
+        // ==========================================
+        function handleOwnerModeClick() {
+            if (isAdminMode) {
+                toggleMode(false);
+            } else {
+                document.getElementById('owner-pin-input').value = '';
+                document.getElementById('auth-error-msg').classList.add('hidden');
+                document.getElementById('owner-auth-modal').classList.remove('hidden');
+                setTimeout(() => document.getElementById('owner-pin-input').focus(), 50);
+                safeCreateIcons();
+            }
+        }
+
+        function closeAuthModal() {
+            document.getElementById('owner-auth-modal').classList.add('hidden');
+        }
+
+        async function verifyOwnerPassword(event) {
+            event.preventDefault();
+            const entered = document.getElementById('owner-pin-input').value;
+            const enteredHash = await sha256Text(entered);
+            if (enteredHash === ownerPasswordHash) {
+                closeAuthModal();
+                toggleMode(true);
+                showToast('Bienvenida al panel de administración');
+            } else {
+                document.getElementById('auth-error-msg').classList.remove('hidden');
+                document.getElementById('owner-pin-input').value = '';
+                document.getElementById('owner-pin-input').focus();
+            }
+        }
+
+        function switchToStore() {
+            if (isAdminMode) toggleMode(false);
+        }
+
+        function toggleMode(forceAdmin) {
+            isAdminMode = typeof forceAdmin === 'boolean' ? forceAdmin : !isAdminMode;
+
+            const storeView = document.getElementById('store-view');
+            const adminView = document.getElementById('admin-view');
+            const modeBtnText = document.getElementById('mode-btn-text');
+            const cartBtn = document.getElementById('open-cart-btn');
+
+            if (isAdminMode) {
+                storeView.classList.add('hidden');
+                adminView.classList.remove('hidden');
+                cartBtn.classList.add('hidden');
+                modeBtnText.textContent = 'Salir de Dueña';
+                renderAdminProducts();
+                renderAdminOffers();
+                loadBankSettingsForm();
+            } else {
+                storeView.classList.remove('hidden');
+                adminView.classList.add('hidden');
+                cartBtn.classList.remove('hidden');
+                modeBtnText.textContent = 'Soy la Dueña';
+                renderStoreProducts();
+                renderOffersCarousel();
+            }
+            safeCreateIcons();
+        }
+
+        function renderAdminProducts() {
+            const list = document.getElementById('admin-products-list');
+            document.getElementById('admin-count').textContent = `${products.length} productos`;
+
+            if (products.length === 0) {
+                list.innerHTML = `<p class="text-sm text-[#54372E]/70 py-6 text-center">Aún no has agregado productos. Usa el formulario para crear el primero.</p>`;
+                return;
+            }
+
+            list.innerHTML = products.map(prod => `
+                <div class="py-4 flex items-center justify-between gap-4">
+                    <div class="flex items-center gap-3.5 min-w-0">
+                        <div class="w-12 h-12 rounded-2xl bg-[#FFF8EF] border border-[#B7C9B5]/60 flex items-center justify-center shrink-0 overflow-hidden">
+                            ${prod.image
+                                ? `<img src="${prod.image}" alt="${escapeHTML(prod.name)}" class="w-full h-full object-cover" style="object-position: ${prod.imgX ?? 50}% ${prod.imgY ?? 50}%; transform: scale(${(prod.imgZoom ?? 100) / 100});">`
+                                : `<i data-lucide="cookie" class="w-6 h-6 text-[#D6A653]"></i>`
+                            }
+                        </div>
+                        <div class="truncate">
+                            <div class="flex items-center gap-2">
+                                <h4 class="font-bold text-[#0F4D46] text-sm sm:text-base truncate">${escapeHTML(prod.name)}</h4>
+                                <span class="text-[11px] bg-[#B7C9B5]/35 text-[#0F4D46] px-2 py-0.5 rounded-full font-medium shrink-0">${escapeHTML(prod.category)}</span>
+                            </div>
+                            <p class="text-xs text-[#54372E]/75 mt-0.5">${escapeHTML(prod.unit)} • <strong class="text-[#0F4D46]">${formatPrice(prod.price)}</strong></p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-1.5 shrink-0">
+                        <button onclick="editProduct('${prod.id}')" title="Editar precio o datos" class="p-2 rounded-xl text-[#0F4D46] hover:bg-[#B7C9B5]/30 transition">
+                            <i data-lucide="pencil" class="w-4 h-4"></i>
+                        </button>
+                        <button onclick="deleteProduct('${prod.id}')" title="Eliminar producto" class="p-2 rounded-xl text-[#E98573] hover:bg-[#E98573]/15 transition">
+                            <i data-lucide="trash-2" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+
+            safeCreateIcons();
+        }
+
+        function compressImageFile(file, maxWidth, quality, callback) {
+            const reader = new FileReader();
+            reader.onerror = function() {
+                showToast('No se pudo leer el archivo seleccionado');
+            };
+            reader.onload = function(e) {
+                const img = new Image();
+                img.onerror = function() {
+                    showToast('Formato de imagen no compatible (usa JPG, PNG o WebP)');
+                };
+                img.onload = function() {
+                    const canvas = document.createElement('canvas');
+                    let width = img.width;
+                    let height = img.height;
+                    if (width > maxWidth) {
+                        height = Math.round((height * maxWidth) / width);
+                        width = maxWidth;
+                    }
+                    canvas.width = width;
+                    canvas.height = height;
+                    const ctx = canvas.getContext('2d');
+                    ctx.fillStyle = '#FFFFFF';
+                    ctx.fillRect(0, 0, width, height);
+                    ctx.drawImage(img, 0, 0, width, height);
+                    callback(canvas.toDataURL('image/jpeg', quality));
+                };
+                img.src = e.target.result;
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function handleProductImageUpload(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+            compressImageFile(file, 700, 0.82, (dataUrl) => {
+                document.getElementById('prod-image-data').value = dataUrl;
+                document.getElementById('prod-image-preview').src = dataUrl;
+                document.getElementById('prod-image-preview-box').classList.remove('hidden');
+                document.getElementById('prod-image-btn-text').textContent = 'Cambiar Foto del Dulce';
+                resetProductImageCrop();
+            });
+        }
+
+        function updateProductImagePreviewStyle() {
+            const preview = document.getElementById('prod-image-preview');
+            if (!preview) return;
+            const zoom = document.getElementById('prod-img-zoom').value || 100;
+            const x = document.getElementById('prod-img-x').value || 50;
+            const y = document.getElementById('prod-img-y').value || 50;
+            preview.style.objectPosition = `${x}% ${y}%`;
+            preview.style.transform = `scale(${zoom / 100})`;
+        }
+
+        function resetProductImageCrop() {
+            document.getElementById('prod-img-zoom').value = 100;
+            document.getElementById('prod-img-x').value = 50;
+            document.getElementById('prod-img-y').value = 50;
+            updateProductImagePreviewStyle();
+        }
+
+        function clearProductImage() {
+            document.getElementById('prod-image-file').value = '';
+            document.getElementById('prod-image-data').value = '';
+            document.getElementById('prod-image-preview-box').classList.add('hidden');
+            document.getElementById('prod-image-btn-text').textContent = 'Subir Foto desde Galería';
+            resetProductImageCrop();
+        }
+
+        function saveProduct(event) {
+            event.preventDefault();
+            const idInput = document.getElementById('prod-id').value;
+            const name = document.getElementById('prod-name').value.trim();
+            const price = parseInt(document.getElementById('prod-price').value, 10);
+            const category = document.getElementById('prod-category').value;
+            const unit = document.getElementById('prod-unit').value.trim() || 'Unidad';
+            const desc = document.getElementById('prod-desc').value.trim();
+            const image = document.getElementById('prod-image-data').value || '';
+            const imgZoom = parseInt(document.getElementById('prod-img-zoom').value, 10) || 100;
+            const imgX = parseInt(document.getElementById('prod-img-x').value, 10) ?? 50;
+            const imgY = parseInt(document.getElementById('prod-img-y').value, 10) ?? 50;
+
+            if (!name || isNaN(price) || price <= 0) return;
+
+            if (idInput) {
+                const idx = products.findIndex(p => p.id === idInput);
+                if (idx !== -1) {
+                    products[idx] = { ...products[idx], name, price, category, unit, desc, image, imgZoom, imgX, imgY };
+                    resetProductForm();
+                    renderAdminProducts();
+                    if (saveAdminState()) showToast('¡Producto actualizado!');
+                }
+            } else {
+                products.unshift({
+                    id: 'p' + Date.now(),
+                    name,
+                    price,
+                    category,
+                    unit,
+                    desc,
+                    image,
+                    imgZoom,
+                    imgX,
+                    imgY
+                });
+                resetProductForm();
+                renderAdminProducts();
+                if (saveAdminState()) showToast('¡Nuevo dulce agregado a la tienda!');
+            }
+        }
+
+        function editProduct(id) {
+            const prod = products.find(p => p.id === id);
+            if (!prod) return;
+
+            document.getElementById('prod-id').value = prod.id;
+            document.getElementById('prod-name').value = prod.name;
+            document.getElementById('prod-price').value = prod.price;
+            document.getElementById('prod-category').value = prod.category;
+            document.getElementById('prod-unit').value = prod.unit;
+            document.getElementById('prod-desc').value = prod.desc;
+
+            if (prod.image) {
+                document.getElementById('prod-image-data').value = prod.image;
+                document.getElementById('prod-image-preview').src = prod.image;
+                document.getElementById('prod-image-preview-box').classList.remove('hidden');
+                document.getElementById('prod-image-btn-text').textContent = 'Cambiar Foto del Dulce';
+                document.getElementById('prod-img-zoom').value = prod.imgZoom ?? 100;
+                document.getElementById('prod-img-x').value = prod.imgX ?? 50;
+                document.getElementById('prod-img-y').value = prod.imgY ?? 50;
+                updateProductImagePreviewStyle();
+            } else {
+                clearProductImage();
+            }
+
+            document.getElementById('form-title').innerHTML = `<i data-lucide="pencil" class="w-5 h-5 text-[#E98573]"></i><span>Editar Producto</span>`;
+            document.getElementById('save-prod-btn').textContent = 'Actualizar Cambios';
+            document.getElementById('cancel-edit-btn').classList.remove('hidden');
+            safeCreateIcons();
+        }
+
+        function resetProductForm() {
+            document.getElementById('product-form').reset();
+            document.getElementById('prod-id').value = '';
+            clearProductImage();
+            document.getElementById('form-title').innerHTML = `<i data-lucide="plus-circle" class="w-5 h-5 text-[#E98573]"></i><span>Agregar Nuevo Dulce</span>`;
+            document.getElementById('save-prod-btn').textContent = 'Guardar Producto';
+            document.getElementById('cancel-edit-btn').classList.add('hidden');
+            safeCreateIcons();
+        }
+
+        function deleteProduct(id) {
+            if (pendingDeleteProductId !== id) {
+                pendingDeleteProductId = id;
+                showToast('Toca de nuevo para confirmar eliminar este dulce');
+                setTimeout(() => { if (pendingDeleteProductId === id) pendingDeleteProductId = null; }, 4000);
+                return;
+            }
+            pendingDeleteProductId = null;
+            if (document.getElementById('prod-id').value === id) resetProductForm();
+            products = products.filter(p => p.id !== id);
+            cart = cart.filter(item => item.id !== id);
+            updateCartBadge();
+            renderAdminProducts();
+            saveClientState();
+            if (saveAdminState()) showToast('Producto eliminado del catálogo');
+        }
+
+        // Logo de la tienda
+        function handleLogoUpload(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+            compressImageFile(file, 300, 0.85, (dataUrl) => {
+                bankSettings.logoImage = dataUrl;
+                updateBrandLogoDisplay();
+                if (saveAdminState()) showToast('¡Logo de la tienda actualizado!');
+            });
+        }
+
+        function resetBrandLogo() {
+            bankSettings.logoImage = '';
+            document.getElementById('logo-image-file').value = '';
+            updateBrandLogoDisplay();
+            if (saveAdminState()) showToast('Logo ilustrado restaurado');
+        }
+
+        function updateBrandLogoDisplay() {
+            const container = document.getElementById('brand-logo-container');
+            const resetBtn = document.getElementById('reset-logo-btn');
+            if (!container) return;
+
+            if (bankSettings.logoImage) {
+                container.innerHTML = `<img src="${bankSettings.logoImage}" alt="${escapeHTML(bankSettings.storeName)}" class="w-full h-full object-cover">`;
+                if (resetBtn) resetBtn.classList.remove('hidden');
+            } else {
+                container.innerHTML = `
+                    <svg viewBox="0 0 120 120" class="w-full h-full">
+                        <rect width="120" height="120" rx="60" fill="#FFFFFF"/>
+                        <circle cx="60" cy="60" r="56" fill="none" stroke="#D6A653" stroke-width="2.2"/>
+                        <circle cx="60" cy="60" r="51.5" fill="none" stroke="#D6A653" stroke-width="1.1"/>
+                        <path d="M 33,22 C 13,44 13,76 33,98" fill="none" stroke="#0F4D46" stroke-width="2.1" stroke-linecap="round"/>
+                        <path d="M 27,31 Q 19,29 17,34 Q 23,35 27,31 Z" fill="#B7C9B5" stroke="#0F4D46" stroke-width="1"/>
+                        <path d="M 22,45 Q 13,44 12,49 Q 18,50 22,45 Z" fill="#B7C9B5" stroke="#0F4D46" stroke-width="1"/>
+                        <path d="M 20,60 Q 11,60 11,65 Q 17,65 20,60 Z" fill="#B7C9B5" stroke="#0F4D46" stroke-width="1"/>
+                        <path d="M 22,75 Q 14,77 15,82 Q 21,80 22,75 Z" fill="#B7C9B5" stroke="#0F4D46" stroke-width="1"/>
+                        <path d="M 28,88 Q 21,92 23,96 Q 28,93 28,88 Z" fill="#B7C9B5" stroke="#0F4D46" stroke-width="1"/>
+                        <path d="M 87,22 C 107,44 107,76 87,98" fill="none" stroke="#0F4D46" stroke-width="2.1" stroke-linecap="round"/>
+                        <path d="M 93,31 Q 101,29 103,34 Q 97,35 93,31 Z" fill="#B7C9B5" stroke="#0F4D46" stroke-width="1"/>
+                        <path d="M 98,45 Q 107,44 108,49 Q 102,50 98,45 Z" fill="#B7C9B5" stroke="#0F4D46" stroke-width="1"/>
+                        <path d="M 100,60 Q 109,60 109,65 Q 103,65 100,60 Z" fill="#B7C9B5" stroke="#0F4D46" stroke-width="1"/>
+                        <path d="M 98,75 Q 106,77 105,82 Q 99,80 98,75 Z" fill="#B7C9B5" stroke="#0F4D46" stroke-width="1"/>
+                        <path d="M 92,88 Q 99,92 97,96 Q 92,93 92,88 Z" fill="#B7C9B5" stroke="#0F4D46" stroke-width="1"/>
+                        <circle cx="60" cy="48" r="19" fill="#54372E"/>
+                        <path d="M 41,48 L 41,72 Q 45,74 47,70 L 47,50 Z" fill="#54372E"/>
+                        <path d="M 79,48 L 79,72 Q 75,74 73,70 L 73,50 Z" fill="#54372E"/>
+                        <path d="M 44,72 L 76,72 L 81,98 Q 60,104 39,98 Z" fill="#FFFFFF" stroke="#54372E" stroke-width="1.3"/>
+                        <path d="M 47,74 L 73,74 L 76,97 Q 60,101 44,97 Z" fill="#E98573"/>
+                        <path d="M 49,74 L 49,68 M 71,74 L 71,68" stroke="#E98573" stroke-width="2.5" stroke-linecap="round"/>
+                        <text x="60" y="88" text-anchor="middle" font-size="6.5" font-weight="800" fill="#FFF8EF" letter-spacing="0.4" font-family="Inter, sans-serif">MIMI'S</text>
+                        <circle cx="60" cy="52" r="14.5" fill="#FDE0D2" stroke="#54372E" stroke-width="1.2"/>
+                        <path d="M 45.5,48 Q 52,38 60,44 Q 68,38 74.5,48 Q 70,35 60,35 Q 50,35 45.5,48 Z" fill="#54372E"/>
+                        <circle cx="54.5" cy="52" r="1.6" fill="#54372E"/>
+                        <circle cx="65.5" cy="52" r="1.6" fill="#54372E"/>
+                        <circle cx="51" cy="56" r="2.3" fill="#E98573" opacity="0.55"/>
+                        <circle cx="69" cy="56" r="2.3" fill="#E98573" opacity="0.55"/>
+                        <path d="M 56.5,57.5 Q 60,61 63.5,57.5" fill="none" stroke="#54372E" stroke-width="1.4" stroke-linecap="round"/>
+                        <path d="M 88,43 C 88,41 85.5,41 85.5,43 C 85.5,41 83,41 83,43 C 83,45.2 85.5,47 85.5,47 C 85.5,47 88,45.2 88,43 Z" fill="#E98573"/>
+                    </svg>
+                `;
+                if (resetBtn) resetBtn.classList.add('hidden');
+            }
+        }
+
+        function handleOfferImageUpload(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+            compressImageFile(file, 1200, 0.85, (dataUrl) => {
+                document.getElementById('offer-image-data').value = dataUrl;
+                document.getElementById('offer-image-preview').src = dataUrl;
+                document.getElementById('offer-image-preview-box').classList.remove('hidden');
+                document.getElementById('offer-image-btn-text').textContent = 'Cambiar Imagen del Banner';
+            });
+        }
+
+        function setOfferImageFit(fit) {
+            currentOfferImgFit = fit;
+            const preview = document.getElementById('offer-image-preview');
+            const coverBtn = document.getElementById('offer-fit-cover-btn');
+            const containBtn = document.getElementById('offer-fit-contain-btn');
+            if (!preview) return;
+
+            if (fit === 'contain') {
+                preview.classList.remove('object-cover');
+                preview.classList.add('object-contain');
+                containBtn.className = 'px-2 py-0.5 rounded-md text-[10px] font-semibold bg-[#0F4D46] text-[#FFF8EF]';
+                coverBtn.className = 'px-2 py-0.5 rounded-md text-[10px] font-semibold bg-white border border-[#B7C9B5] text-[#54372E]';
+            } else {
+                preview.classList.remove('object-contain');
+                preview.classList.add('object-cover');
+                coverBtn.className = 'px-2 py-0.5 rounded-md text-[10px] font-semibold bg-[#0F4D46] text-[#FFF8EF]';
+                containBtn.className = 'px-2 py-0.5 rounded-md text-[10px] font-semibold bg-white border border-[#B7C9B5] text-[#54372E]';
+            }
+        }
+
+        function updateOfferImagePreviewStyle() {
+            const preview = document.getElementById('offer-image-preview');
+            if (!preview) return;
+            const zoom = document.getElementById('offer-img-zoom').value || 100;
+            const x = document.getElementById('offer-img-x').value || 50;
+            const y = document.getElementById('offer-img-y').value || 50;
+            preview.style.objectPosition = `${x}% ${y}%`;
+            preview.style.transform = `scale(${zoom / 100})`;
+        }
+
+        function clearOfferImage() {
+            document.getElementById('offer-image-file').value = '';
+            document.getElementById('offer-image-data').value = '';
+            document.getElementById('offer-image-preview-box').classList.add('hidden');
+            document.getElementById('offer-image-btn-text').textContent = 'Subir Imagen para el Banner';
+            currentOfferImgFit = 'cover';
+        }
+
+        function renderAdminOffers() {
+            const list = document.getElementById('admin-offers-list');
+            const badge = document.getElementById('offers-count-badge');
+            if (!list || !badge) return;
+
+            badge.textContent = `${offers.length} ${offers.length === 1 ? 'activa' : 'activas'}`;
+
+            list.innerHTML = offers.map(of => `
+                <div class="p-3 rounded-2xl bg-[#FFF8EF] border border-[#B7C9B5]/60 flex items-center justify-between gap-2">
+                    <div class="min-w-0">
+                        <p class="text-[10px] font-bold uppercase text-[#E98573] truncate">${escapeHTML(of.badge || 'OFERTA')}</p>
+                        <p class="text-xs font-bold text-[#0F4D46] truncate">${escapeHTML(of.title || 'Banner con imagen')}</p>
+                    </div>
+                    <div class="flex items-center gap-1 shrink-0">
+                        <button type="button" onclick="editOfferSlide('${of.id}')" title="Editar oferta" class="p-1.5 rounded-lg text-[#0F4D46] hover:bg-[#B7C9B5]/30 transition">
+                            <i data-lucide="pencil" class="w-4 h-4"></i>
+                        </button>
+                        <button type="button" onclick="deleteOfferSlide('${of.id}')" title="Eliminar oferta" class="p-1.5 rounded-lg text-[#E98573] hover:bg-[#E98573]/15 transition">
+                            <i data-lucide="trash-2" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+            safeCreateIcons();
+        }
+
+        function editOfferSlide(id) {
+            const of = offers.find(o => o.id === id);
+            if (!of) return;
+            document.getElementById('offer-edit-id').value = of.id;
+            document.getElementById('offer-badge').value = of.badge || '';
+            document.getElementById('offer-title').value = of.title || '';
+            document.getElementById('offer-subtitle').value = of.subtitle || '';
+            document.getElementById('offer-theme').value = of.theme || 'emerald';
+
+            if (of.image) {
+                document.getElementById('offer-image-data').value = of.image;
+                document.getElementById('offer-image-preview').src = of.image;
+                document.getElementById('offer-image-preview-box').classList.remove('hidden');
+                document.getElementById('offer-image-btn-text').textContent = 'Cambiar Imagen del Banner';
+                setOfferImageFit(of.imgFit || 'cover');
+                document.getElementById('offer-img-zoom').value = of.imgZoom ?? 100;
+                document.getElementById('offer-img-x').value = of.imgX ?? 50;
+                document.getElementById('offer-img-y').value = of.imgY ?? 50;
+                updateOfferImagePreviewStyle();
+            } else {
+                clearOfferImage();
+            }
+
+            document.getElementById('save-offer-btn').textContent = 'Guardar Cambios de Oferta';
+            document.getElementById('cancel-offer-edit-btn').classList.remove('hidden');
+        }
+
+        function resetOfferForm() {
+            document.getElementById('offer-form').reset();
+            document.getElementById('offer-edit-id').value = '';
+            clearOfferImage();
+            document.getElementById('save-offer-btn').textContent = 'Publicar Oferta en Carrusel';
+            document.getElementById('cancel-offer-edit-btn').classList.add('hidden');
+        }
+
+        function saveOfferSlide(event) {
+            event.preventDefault();
+            const editId = document.getElementById('offer-edit-id').value;
+            const badge = document.getElementById('offer-badge').value.trim();
+            const title = document.getElementById('offer-title').value.trim();
+            const subtitle = document.getElementById('offer-subtitle').value.trim();
+            const theme = document.getElementById('offer-theme').value;
+            const image = document.getElementById('offer-image-data').value || '';
+            const imgZoom = parseInt(document.getElementById('offer-img-zoom').value, 10) || 100;
+            const imgX = parseInt(document.getElementById('offer-img-x').value, 10) ?? 50;
+            const imgY = parseInt(document.getElementById('offer-img-y').value, 10) ?? 50;
+
+            if (!image && theme !== 'brand' && !title && !badge) {
+                showToast('Escribe un título o sube una imagen para el banner');
+                return;
+            }
+
+            if (editId) {
+                const idx = offers.findIndex(o => o.id === editId);
+                if (idx !== -1) {
+                    offers[idx] = {
+                        ...offers[idx],
+                        badge,
+                        title,
+                        subtitle,
+                        theme,
+                        image,
+                        imgFit: currentOfferImgFit,
+                        imgZoom,
+                        imgX,
+                        imgY
+                    };
+                    currentOfferIndex = idx;
+                    resetOfferForm();
+                    renderAdminOffers();
+                    renderOffersCarousel();
+                    startOffersAutoplay();
+                    if (saveAdminState()) showToast('¡Oferta del banner actualizada!');
+                }
+            } else {
+                offers.unshift({
+                    id: 'of' + Date.now(),
+                    badge,
+                    title,
+                    subtitle,
+                    theme,
+                    image,
+                    imgFit: currentOfferImgFit,
+                    imgZoom,
+                    imgX,
+                    imgY
+                });
+                currentOfferIndex = 0;
+                resetOfferForm();
+                renderAdminOffers();
+                renderOffersCarousel();
+                startOffersAutoplay();
+                if (saveAdminState()) showToast('¡Oferta publicada en el carrusel!');
+            }
+        }
+
+        function deleteOfferSlide(id) {
+            if (offers.length <= 1) {
+                showToast('Debe quedar al menos 1 anuncio en el carrusel');
+                return;
+            }
+            if (pendingDeleteOfferId !== id) {
+                pendingDeleteOfferId = id;
+                showToast('Toca de nuevo para confirmar eliminar la oferta');
+                setTimeout(() => { if (pendingDeleteOfferId === id) pendingDeleteOfferId = null; }, 4000);
+                return;
+            }
+            pendingDeleteOfferId = null;
+            offers = offers.filter(o => o.id !== id);
+            if (document.getElementById('offer-edit-id').value === id) resetOfferForm();
+            currentOfferIndex = 0;
+            renderAdminOffers();
+            renderOffersCarousel();
+            startOffersAutoplay();
+            if (saveAdminState()) showToast('Oferta eliminada del carrusel');
+        }
+
+        function loadBankSettingsForm() {
+            document.getElementById('bank-store-name').value = bankSettings.storeName;
+            document.getElementById('bank-whatsapp').value = bankSettings.whatsappNumber || '';
+            document.getElementById('bank-webhook').value = bankSettings.webhookUrl || '';
+            document.getElementById('bank-holder').value = bankSettings.holder;
+            document.getElementById('bank-rut').value = bankSettings.rut;
+            document.getElementById('bank-name').value = bankSettings.bank;
+            document.getElementById('bank-type').value = bankSettings.accountType;
+            document.getElementById('bank-number').value = bankSettings.accountNumber;
+            document.getElementById('bank-email').value = bankSettings.email;
+        }
+
+        function updateStoreTitleDisplay() {
+            const fullName = bankSettings.storeName || "Mimi's Tentación";
+            document.title = `${fullName} — Detalles hechos con amor`;
+
+            const parts = fullName.trim().split(' ');
+            const scriptEl = document.getElementById('store-brand-script');
+            const subEl = document.getElementById('store-brand-sub');
+            if (scriptEl && subEl) {
+                if (parts.length > 1) {
+                    scriptEl.textContent = parts[0];
+                    subEl.textContent = parts.slice(1).join(' ');
+                } else {
+                    scriptEl.textContent = fullName;
+                    subEl.textContent = '';
+                }
+            }
+        }
+
+        function saveBankSettings(event) {
+            event.preventDefault();
+            const rawWa = document.getElementById('bank-whatsapp').value.trim();
+            if (rawWa && rawWa.replace(/\D/g, '').length < 8) {
+                showToast('Ingresa un número de WhatsApp válido con código de país (ej: 56912345678)');
+                document.getElementById('bank-whatsapp').focus();
+                return;
+            }
+            bankSettings = {
+                ...bankSettings,
+                storeName: document.getElementById('bank-store-name').value.trim() || "Mimi's Tentación",
+                whatsappNumber: rawWa,
+                webhookUrl: document.getElementById('bank-webhook').value.trim(),
+                holder: document.getElementById('bank-holder').value.trim(),
+                rut: document.getElementById('bank-rut').value.trim(),
+                bank: document.getElementById('bank-name').value.trim(),
+                accountType: document.getElementById('bank-type').value.trim(),
+                accountNumber: document.getElementById('bank-number').value.trim(),
+                email: document.getElementById('bank-email').value.trim()
+            };
+            updateStoreTitleDisplay();
+            if (saveAdminState()) showToast('¡Datos de la tienda y cuenta actualizados!');
+        }
+
+        function exportConfigSnippet() {
+            const snippet = `// Pega esto reemplazando ownerPasswordHash, bankSettings, products y offers en el archivo HTML:\nlet ownerPasswordHash = ${JSON.stringify(ownerPasswordHash)};\n\nlet bankSettings = ${JSON.stringify(bankSettings, null, 4)};\n\nlet products = ${JSON.stringify(products, null, 4)};\n\nlet offers = ${JSON.stringify(offers, null, 4)};`;
+            const tempArea = document.createElement('textarea');
+            tempArea.value = snippet;
+            document.body.appendChild(tempArea);
+            tempArea.select();
+            try {
+                document.execCommand('copy');
+                showToast('¡Configuración copiada! Pégala en tu HTML para publicarla');
+            } catch (e) {
+                showToast('No se pudo copiar la configuración');
+            }
+            document.body.removeChild(tempArea);
+        }
+
+        async function changeOwnerPassword(event) {
+            event.preventDefault();
+            const newPass = document.getElementById('new-owner-pass').value.trim();
+            if (newPass.length < 4) return;
+            ownerPasswordHash = await sha256Text(newPass);
+            document.getElementById('new-owner-pass').value = '';
+            if (saveAdminState()) showToast('¡Contraseña actualizada correctamente!');
+        }
+
+        // Persistencia separada: datos del cliente vs configuración de la dueña
+        const CLIENT_STORAGE_KEY = 'mimis_tentacion_client_v2';
+        const ADMIN_STORAGE_KEY = 'mimis_tentacion_admin_v2';
+        const LEGACY_STORAGE_KEY = 'mimis_tentacion_state_v1';
+
+        function saveClientState() {
+            try {
+                const compactCart = cart.map(item => ({ id: item.id, qty: item.qty }));
+                const clientState = {
+                    cart: compactCart,
+                    usedReceiptHashes,
+                    pendingWhatsAppOrder: pendingWhatsAppOrder ? {
+                        ...pendingWhatsAppOrder,
+                        receiptImage: ''
+                    } : null
+                };
+                localStorage.setItem(CLIENT_STORAGE_KEY, JSON.stringify(clientState));
+            } catch (e) {
+                console.warn('No se pudo guardar estado del cliente:', e);
+            }
+        }
+
+        function saveAdminState() {
+            try {
+                const adminState = {
+                    configVersion: CONFIG_VERSION,
+                    products,
+                    offers,
+                    bankSettings,
+                    ownerPasswordHash
+                };
+                localStorage.setItem(ADMIN_STORAGE_KEY, JSON.stringify(adminState));
+                if (typeof window.syncStoreConfigToCloud === 'function') {
+                    window.syncStoreConfigToCloud(adminState).then((ok) => {
+                        if (!ok) {
+                            showToast('⚠ Guardado local, pero falló la sincronización en la nube');
+                        }
+                    });
+                }
+                return true;
+            } catch (e) {
+                console.warn('No se pudo guardar en localStorage:', e);
+                showToast('⚠ Memoria del navegador llena: usa fotos más livianas para guardar cambios');
+                return false;
+            }
+        }
+
+        // Aplicar actualizaciones en vivo recibidas desde la nube en todos los dispositivos
+        window.applyCloudStoreData = function(cloudData) {
+            if (!cloudData) return;
+            if (Array.isArray(cloudData.products)) {
+                products = cloudData.products.map(p => ({
+                    ...p,
+                    category: p.category === 'Otros Dulces' ? 'Cajas y Regalos' : p.category
+                }));
+            }
+            if (Array.isArray(cloudData.offers) && cloudData.offers.length > 0) {
+                offers = cloudData.offers;
+            }
+            if (cloudData.bankSettings) {
+                bankSettings = { ...bankSettings, ...cloudData.bankSettings };
+            }
+            if (cloudData.ownerPasswordHash) {
+                ownerPasswordHash = cloudData.ownerPasswordHash;
+            }
+
+            // Limpiar cualquier producto eliminado del carrito activo del cliente
+            cart = cart.filter(item => products.some(p => p.id === item.id));
+            updateCartBadge();
+            updateStoreTitleDisplay();
+            updateBrandLogoDisplay();
+
+            if (isAdminMode) {
+                renderAdminProducts();
+                renderAdminOffers();
+                loadBankSettingsForm();
+            } else {
+                renderOffersCarousel();
+                startOffersAutoplay();
+                renderStoreProducts();
+            }
+            safeCreateIcons();
+        };
+
+        function loadAppState() {
+            try {
+                const rawAdmin = localStorage.getItem(ADMIN_STORAGE_KEY);
+                const rawLegacy = !rawAdmin ? localStorage.getItem(LEGACY_STORAGE_KEY) : null;
+                const parsedAdmin = rawAdmin ? JSON.parse(rawAdmin) : (rawLegacy ? JSON.parse(rawLegacy) : null);
+
+                if (parsedAdmin && (!parsedAdmin.configVersion || parsedAdmin.configVersion === CONFIG_VERSION)) {
+                    if (Array.isArray(parsedAdmin.products)) {
+                        products = parsedAdmin.products.map(p => ({
+                            ...p,
+                            category: p.category === 'Otros Dulces' ? 'Cajas y Regalos' : p.category
+                        }));
+                    }
+                    if (Array.isArray(parsedAdmin.offers) && parsedAdmin.offers.length > 0) offers = parsedAdmin.offers;
+                    if (parsedAdmin.bankSettings) bankSettings = { ...bankSettings, ...parsedAdmin.bankSettings };
+                    if (parsedAdmin.ownerPasswordHash) ownerPasswordHash = parsedAdmin.ownerPasswordHash;
+                }
+
+                const rawClient = localStorage.getItem(CLIENT_STORAGE_KEY);
+                if (rawClient) {
+                    const savedClient = JSON.parse(rawClient);
+                    if (Array.isArray(savedClient.cart)) {
+                        cart = savedClient.cart
+                            .filter(item => item && item.id && item.qty > 0 && products.some(p => p.id === item.id))
+                            .map(item => ({ id: item.id, qty: item.qty }));
+                    }
+                    if (Array.isArray(savedClient.usedReceiptHashes)) usedReceiptHashes = savedClient.usedReceiptHashes;
+                    if (savedClient.pendingWhatsAppOrder && !isPendingOrderExpired(savedClient.pendingWhatsAppOrder)) {
+                        pendingWhatsAppOrder = savedClient.pendingWhatsAppOrder;
+                    }
+                }
+            } catch (e) {
+                console.warn('No se pudo cargar desde localStorage:', e);
+            }
+        }
+
+        // Inicializar aplicación de inmediato sin bloquear por recursos externos
+        function initApp() {
+            loadAppState();
+            updateCartBadge();
+            updateStoreTitleDisplay();
+            updateBrandLogoDisplay();
+            renderOffersCarousel();
+            startOffersAutoplay();
+            renderStoreProducts();
+            safeCreateIcons();
+        }
+
+        initApp();
+        window.addEventListener('load', safeCreateIcons);
+    </script>
+</body>
+</html>
